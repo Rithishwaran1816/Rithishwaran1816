@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Rithishwaran K — Neural Systems Builder</title>
+  <desc id="desc">A dark technical portfolio banner with a subtle animated scan line, moving signal particles, and a glowing neural core.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070A12"/><stop offset=".55" stop-color="#0B1020"/><stop offset="1" stop-color="#090B14"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#55D6E8"/><stop offset=".55" stop-color="#A78BFA"/><stop offset="1" stop-color="#C4A7FF"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#A78BFA" stop-opacity=".25"/><stop offset="1" stop-color="#55D6E8" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#A7B2D0" stroke-opacity=".065"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="390" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="390" fill="url(#bg)"/>
+    <rect width="1200" height="390" fill="url(#grid)"/>
+    <ellipse cx="930" cy="190" rx="340" ry="260" fill="url(#halo)">
+      <animate attributeName="opacity" values=".55;1;.55" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M0 300H1200" stroke="#55D6E8" stroke-opacity=".08"/>
+    <path d="M0 0V390M1200 0V390" stroke="#A78BFA" stroke-opacity=".12"/>
+    <g fill="none" stroke="url(#accent)" stroke-opacity=".38" stroke-width="1.5">
+      <path d="M700 70L820 118L930 62L1040 120L1140 70"/>
+      <path d="M680 170L800 220L920 160L1040 220L1160 170"/>
+      <path d="M730 290L840 245L960 300L1070 250L1165 310"/>
+      <path d="M820 118L800 220L840 245M930 62L920 160L960 300M1040 120L1040 220L1070 250"/>
+      <path d="M700 70L680 170L730 290M1140 70L1160 170L1165 310"/>
+      <path d="M820 118L920 160L1040 220M800 220L920 160L1070 250"/>
+    </g>
+    <g fill="#55D6E8" filter="url(#glow)">
+      <circle cx="700" cy="70" r="3"/><circle cx="680" cy="170" r="3"/><circle cx="730" cy="290" r="3"/>
+      <circle cx="820" cy="118" r="4"/><circle cx="800" cy="220" r="3"/><circle cx="840" cy="245" r="3"/>
+      <circle cx="930" cy="62" r="3"/><circle cx="920" cy="160" r="4"/><circle cx="960" cy="300" r="3"/>
+    </g>
+    <g fill="#A78BFA" filter="url(#glow)">
+      <circle cx="1040" cy="120" r="4"/><circle cx="1040" cy="220" r="3"/><circle cx="1070" cy="250" r="3"/>
+      <circle cx="1140" cy="70" r="3"/><circle cx="1160" cy="170" r="4"/><circle cx="1165" cy="310" r="3"/>
+    </g>
+    <g transform="translate(965 190)" fill="none" stroke="url(#accent)" stroke-width="2" filter="url(#glow)">
+      <circle r="62" stroke-opacity=".45"><animate attributeName="r" values="58;66;58" dur="6s" repeatCount="indefinite"/></circle>
+      <circle r="43" stroke-opacity=".8" stroke-dasharray="5 9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/></circle>
+      <circle r="25" stroke-opacity=".65" stroke-dasharray="2 5"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="19s" repeatCount="indefinite"/></circle>
+      <path d="M0-22L19-11L19 11L0 22L-19 11L-19-11Z"/>
+      <circle r="7" fill="#E6E8F0" stroke="none"><animate attributeName="opacity" values=".65;1;.65" dur="2.4s" repeatCount="indefinite"/></circle>
+    </g>
+    <g fill="#55D6E8" opacity=".9">
+      <circle r="3"><animateMotion dur="7s" repeatCount="indefinite" path="M690 110 L820 118 L930 62 L1040 120 L1140 70"/></circle>
+      <circle r="2.5"><animateMotion dur="9s" repeatCount="indefinite" path="M680 170 L800 220 L920 160 L1040 220 L1160 170"/></circle>
+      <circle r="2.5"><animateMotion dur="11s" repeatCount="indefinite" path="M730 290 L840 245 L960 300 L1070 250 L1165 310"/></circle>
+    </g>
+    <rect x="-2" y="0" width="1204" height="2" fill="url(#accent)" opacity=".0">
+      <animate attributeName="y" values="-4;394" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.42;0" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M62 58H94M62 58V90M1138 58H1106M1138 58V90M62 332H94M62 332V300M1138 332H1106M1138 332V300" stroke="url(#accent)" stroke-width="2" fill="none" stroke-opacity=".8"/>
+    <text x="92" y="112" fill="#55D6E8" font-family="monospace" font-size="14" letter-spacing="4">NEURAL SYSTEMS / ENGINEERING LOG</text>
+    <text x="88" y="190" fill="#F4F5FA" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" letter-spacing="1">RITHISHWARAN K</text>
+    <rect x="92" y="211" width="395" height="3" rx="2" fill="url(#accent)"/>
+    <text x="92" y="255" fill="#D8DCEE" font-family="Arial, Helvetica, sans-serif" font-size="22">Founder @ Zyphora Creations</text>
+    <text x="92" y="290" fill="#9BA7C2" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1">AGENTIC AI · FULL-STACK · INTELLIGENT PRODUCTS</text>
+    <text x="92" y="333" fill="#55D6E8" font-family="monospace" font-size="11" letter-spacing="2">BUILDING SYSTEMS THAT CONNECT IDEAS TO REAL-WORLD IMPACT</text>
+  </g>
+</svg>
