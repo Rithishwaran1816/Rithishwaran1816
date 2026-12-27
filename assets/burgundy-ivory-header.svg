@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Rithishwaran K — Engineering Portfolio</title>
+  <desc id="desc">An editorial ivory and burgundy developer banner with a gently animated orbital motif, gold signal line, and subtle moving details.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".58" stop-color="#F7F4F0"/><stop offset="1" stop-color="#EEE5DF"/></linearGradient>
+    <linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4A1F30"/><stop offset=".58" stop-color="#762F46"/><stop offset="1" stop-color="#9B405D"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#B18A58"/><stop offset=".5" stop-color="#D6B77F"/><stop offset="1" stop-color="#B18A58"/></linearGradient>
+    <pattern id="paperGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#762F46" stroke-opacity=".055"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="390" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="390" fill="url(#paper)"/>
+    <rect width="1200" height="390" fill="url(#paperGrid)"/>
+    <path d="M0 0H1200V14H0Z" fill="url(#wine)"/>
+    <path d="M0 376H1200" stroke="#B18A58" stroke-width="2" opacity=".7"/>
+    <path d="M760 0H1200V390H900C825 318 805 236 760 0Z" fill="#4A1F30" opacity=".035"/>
+    <g fill="none" stroke="#762F46" stroke-opacity=".22" stroke-width="1.2">
+      <path d="M760 70L865 110L970 62L1075 116L1160 75"/>
+      <path d="M740 170L850 215L960 158L1070 216L1170 170"/>
+      <path d="M780 290L880 250L980 302L1080 252L1170 310"/>
+      <path d="M865 110L850 215L880 250M970 62L960 158L980 302M1075 116L1070 216L1080 252"/>
+    </g>
+    <g fill="#9B405D" opacity=".72">
+      <circle cx="760" cy="70" r="3"/><circle cx="740" cy="170" r="3"/><circle cx="780" cy="290" r="3"/>
+      <circle cx="865" cy="110" r="4"/><circle cx="850" cy="215" r="3"/><circle cx="880" cy="250" r="3"/>
+      <circle cx="970" cy="62" r="3"/><circle cx="960" cy="158" r="4"/><circle cx="980" cy="302" r="3"/>
+      <circle cx="1075" cy="116" r="4"/><circle cx="1070" cy="216" r="3"/><circle cx="1080" cy="252" r="3"/>
+      <circle cx="1160" cy="75" r="3"/><circle cx="1170" cy="170" r="4"/><circle cx="1170" cy="310" r="3"/>
+    </g>
+    <g transform="translate(980 190)" fill="none">
+      <circle r="112" stroke="#B18A58" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="2 9"/>
+      <circle r="82" stroke="#762F46" stroke-opacity=".32" stroke-width="1.5"/>
+      <circle r="58" stroke="#9B405D" stroke-opacity=".6" stroke-width="2" stroke-dasharray="4 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="52s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="34" stroke="#B18A58" stroke-opacity=".8" stroke-width="2">
+        <animate attributeName="r" values="32;36;32" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M0-23L20-11L20 11L0 23L-20 11L-20-11Z" stroke="#762F46" stroke-width="2" fill="#F7F4F0"/>
+      <circle r="7" fill="#B18A58" stroke="none">
+        <animate attributeName="opacity" values=".55;1;.55" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g fill="#B18A58">
+      <circle r="3"><animateMotion dur="13s" repeatCount="indefinite" path="M760 70L865 110L970 62L1075 116L1160 75"/></circle>
+      <circle r="2.5"><animateMotion dur="16s" repeatCount="indefinite" path="M740 170L850 215L960 158L1070 216L1170 170"/></circle>
+    </g>
+    <path d="M66 62H96M66 62V92M1134 62H1104M1134 62V92M66 328H96M66 328V298M1134 328H1104M1134 328V298" stroke="#B18A58" stroke-width="2" fill="none" opacity=".85"/>
+    <text x="96" y="111" fill="#9B405D" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO  /  2026</text>
+    <text x="92" y="190" fill="#4A1F30" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700" letter-spacing=".5">RITHISHWARAN K</text>
+    <path d="M96 214H510" stroke="url(#gold)" stroke-width="3" stroke-linecap="round">
+      <animate attributeName="stroke-dasharray" values="0 414;414 0;0 414" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <text x="96" y="258" fill="#762F46" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600">Founder @ Zyphora Creations</text>
+    <text x="96" y="293" fill="#62535A" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1">AGENTIC AI  ·  FULL-STACK  ·  CLOUD &amp; INTELLIGENT PRODUCTS</text>
+    <text x="96" y="334" fill="#9B405D" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">BUILDING USEFUL SYSTEMS WITH PURPOSE</text>
+  </g>
+</svg>
