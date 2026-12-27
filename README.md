@@ -31,6 +31,16 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
 ---
 
+## Engineering console
+
+<div align="center">
+  <img src="./assets/obsidian-terminal.svg" width="100%" alt="Animated Obsidian terminal with an illustrative engineering session" />
+</div>
+
+<sub>Illustrative terminal artwork — not a live command feed or real-time system status.</sub>
+
+---
+
 ## Selected projects
 
 <div align="center">
@@ -66,10 +76,10 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
   <br /><br />
 
   <a href="https://github.com/Rithishwaran1816">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Rithishwaran1816&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=762F46&icon_color=B18A58&text_color=4A1F30&rank_icon=github&include_all_commits=true" alt="GitHub profile overview and contribution statistics" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Rithishwaran1816&show_icons=true&hide_border=true&bg_color=101014&title_color=D8B77E&icon_color=B45C76&text_color=F5EDE8&rank_icon=github&include_all_commits=true" alt="GitHub profile overview and contribution statistics" />
   </a>
   <a href="https://github.com/Rithishwaran1816">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rithishwaran1816&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=762F46&text_color=4A1F30&langs_count=8" alt="Most used programming languages on GitHub" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rithishwaran1816&layout=compact&hide_border=true&bg_color=101014&title_color=D8B77E&text_color=F5EDE8&langs_count=8" alt="Most used programming languages on GitHub" />
   </a>
 
   <br /><br />
@@ -77,7 +87,7 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
   **CONTRIBUTION TIMELINE**
 
   <a href="https://github.com/Rithishwaran1816">
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rithishwaran1816&bg_color=F7F4F0&color=4A1F30&line=762F46&point=B18A58&area=true&area_color=E8DFD8&hide_border=true&custom_title=Contribution%20activity" alt="GitHub contribution activity timeline" />
+    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rithishwaran1816&bg_color=101014&color=E8DDE0&line=B45C76&point=D8B77E&area=true&area_color=4A1F30&hide_border=true&custom_title=Contribution%20activity" alt="GitHub contribution activity timeline" />
   </a>
 
   <br /><br />
@@ -85,7 +95,7 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
   **STREAK & CONSISTENCY**
 
   <a href="https://github.com/Rithishwaran1816">
-    <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rithishwaran1816&hide_border=true&background=FFFFFF&ring=762F46&fire=B18A58&currStreakLabel=762F46&sideLabels=4A1F30&dates=8B777D" alt="GitHub contribution streak statistics" />
+    <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rithishwaran1816&hide_border=true&background=101014&ring=B45C76&fire=D8B77E&currStreakLabel=D8B77E&sideLabels=E8DDE0&dates=BDA9B0" alt="GitHub contribution streak statistics" />
   </a>
 
   <br /><br />
