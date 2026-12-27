@@ -77,16 +77,10 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
 GitHub maintains the authoritative contribution calendar on my [profile page](https://github.com/Rithishwaran1816). Visit it to see the contribution grid and repository activity directly from GitHub.
 
-<div align="center">
-  <img src="./assets/obsidian-ascii-activity.svg" width="100%" alt="Animated ASCII terminal banner introducing recent engineering activity" />
-</div>
-
-<sub>Animated ASCII terminal artwork — the event list below is refreshed separately from GitHub's public events feed.</sub>
-
 ### Recent engineering activity
 
 <!-- RECENT-ACTIVITY:START -->
-_The timeline will populate after the first scheduled workflow run. You can also trigger it manually from the Actions tab._
+_The animated terminal timeline will populate after the next workflow run._
 <!-- RECENT-ACTIVITY:END -->
 
 ### What I'm building around
