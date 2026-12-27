@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250" role="img" aria-labelledby="title desc">
+<title id="title">Animated ASCII activity stream</title>
+<desc id="desc">A terminal-inspired ASCII animation in obsidian, burgundy, ivory, and antique gold, introducing the recent GitHub activity timeline.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#21151D"/><stop offset=".55" stop-color="#141116"/><stop offset="1" stop-color="#101014"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#762F46"/><stop offset=".55" stop-color="#B45C76"/><stop offset="1" stop-color="#D8B77E"/></linearGradient>
+ <linearGradient id="scan"><stop stop-color="#D8B77E" stop-opacity="0"/><stop offset=".5" stop-color="#D8B77E" stop-opacity=".12"/><stop offset="1" stop-color="#D8B77E" stop-opacity="0"/></linearGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="1098" height="248" rx="15"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1100" height="250" rx="16" fill="url(#bg)"/>
+ <rect x="1" y="1" width="1098" height="248" rx="15" fill="none" stroke="#684052"/>
+ <path d="M0 2H1100" stroke="url(#gold)" stroke-width="3"/>
+ <g font-family="monospace" font-size="13" fill="#B45C76" opacity=".46">
+  <text x="30" y="42">01  01001110  01000101  01010111  01010011  01001100  01000101  01010100</text>
+  <text x="30" y="72">02  { commit } ---&gt; [ build ] ---&gt; { test } ---&gt; [ merge ] ---&gt; { repeat }</text>
+  <text x="30" y="102">03  . . : : + + * * # # @ @ # # * * + + : : . . : : + + * * # # @ @</text>
+  <text x="30" y="132">04  01010011  01010100  01010010  01000101  01000001  01001101  01010011</text>
+  <text x="30" y="162">05  /\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\</text>
+  <text x="30" y="192">06  &lt; activity.stream / public.events / refresh:6h / status: tracking &gt;</text>
+ </g>
+ <g font-family="monospace" font-size="13" fill="#D8B77E">
+  <text x="30" y="42" opacity="0"><animate attributeName="opacity" values="0;.9;0" dur="5s" repeatCount="indefinite"/></text>
+  <text x="30" y="222" font-size="11" letter-spacing="2">[ OBSIDIAN TERMINAL ]</text>
+  <text x="1070" y="222" text-anchor="end" font-size="11" letter-spacing="2">PUBLIC GITHUB EVENT STREAM</text>
+ </g>
+ <g transform="translate(0 0)">
+  <rect x="-180" y="0" width="150" height="250" fill="url(#scan)"><animate attributeName="x" values="-180;1180;-180" dur="9s" repeatCount="indefinite"/></rect>
+ </g>
+ <g transform="translate(845 24)">
+  <rect width="225" height="34" rx="6" fill="#2A1B25" stroke="#684052"/>
+  <circle cx="17" cy="17" r="4" fill="#D8B77E"><animate attributeName="opacity" values=".25;1;.25" dur="1.8s" repeatCount="indefinite"/></circle>
+  <text x="31" y="21" fill="#FFF6EF" font-family="monospace" font-size="11" letter-spacing="1">ACTIVITY / MONITOR</text>
+ </g>
+ <text x="30" y="218" fill="#FFF6EF" font-family="Georgia,serif" font-size="24">Recent engineering activity</text>
+ <rect x="388" y="201" width="8" height="22" fill="#D8B77E"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
