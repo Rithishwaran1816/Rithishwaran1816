@@ -79,6 +79,12 @@ GitHub maintains the authoritative contribution calendar on my [profile page](ht
 
 ### Recent engineering activity
 
+<div align="center">
+  <img src="./assets/obsidian-ascii-activity.svg" width="100%" alt="Animated ASCII terminal activity timeline; recent event entries are generated automatically from GitHub's public events feed" />
+</div>
+
+<sub>Terminal-style activity timeline · entries are refreshed from GitHub's public events feed.</sub>
+
 <!-- RECENT-ACTIVITY:START -->
 _The animated terminal timeline will populate after the next workflow run._
 <!-- RECENT-ACTIVITY:END -->
