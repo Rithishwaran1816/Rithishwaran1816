@@ -54,20 +54,44 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
 <div align="center">
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rithishwaran1816&show_icons=true&hide_border=true&bg_color=F7F4F0&title_color=762F46&icon_color=B18A58&text_color=4A1F30&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rithishwaran1816&layout=compact&hide_border=true&bg_color=F7F4F0&title_color=762F46&text_color=4A1F30" alt="Most used programming languages" />
+  <sub>PROFILE OVERVIEW · LANGUAGE MIX · CONTRIBUTION RHYTHM</sub>
 
-  <br />
+  <br /><br />
 
-  <img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rithishwaran1816&hide_border=true&background=F7F4F0&ring=762F46&fire=B18A58&currStreakLabel=762F46&sideLabels=4A1F30&dates=8B777D" alt="GitHub contribution streak" />
+  <a href="https://github.com/Rithishwaran1816">
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Rithishwaran1816&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=762F46&icon_color=B18A58&text_color=4A1F30&rank_icon=github&include_all_commits=true" alt="GitHub profile overview and contribution statistics" />
+  </a>
+  <a href="https://github.com/Rithishwaran1816">
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rithishwaran1816&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=762F46&text_color=4A1F30&langs_count=8" alt="Most used programming languages on GitHub" />
+  </a>
 
-  <br />
+  <br /><br />
 
-  <img width="96%" src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
+  **CONTRIBUTION TIMELINE**
+
+  <a href="https://github.com/Rithishwaran1816">
+    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rithishwaran1816&bg_color=F7F4F0&color=4A1F30&line=762F46&point=B18A58&area=true&area_color=E8DFD8&hide_border=true&custom_title=Contribution%20activity" alt="GitHub contribution activity timeline" />
+  </a>
+
+  <br /><br />
+
+  **STREAK & CONSISTENCY**
+
+  <a href="https://github.com/Rithishwaran1816">
+    <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rithishwaran1816&hide_border=true&background=FFFFFF&ring=762F46&fire=B18A58&currStreakLabel=762F46&sideLabels=4A1F30&dates=8B777D" alt="GitHub contribution streak statistics" />
+  </a>
+
+  <br /><br />
+
+  **CONTRIBUTION GRID**
+
+  <a href="https://github.com/Rithishwaran1816">
+    <img width="98%" src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution grid snake" />
+  </a>
 
 </div>
 
-<sub>Statistics and streak cards are provided by third-party services and may be delayed or unavailable. Contribution visuals refresh through GitHub Actions; they are not second-by-second live metrics.</sub>
+<sub>Metrics and language rankings are supplied by third-party services and may be delayed, cached, or unavailable. Contribution activity reflects GitHub-recorded events, not a live feed. The contribution snake refreshes through GitHub Actions.</sub>
 
 ## Connect
 
