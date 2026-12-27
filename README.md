@@ -30,39 +30,17 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
 ## Selected projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>PORTABLE OFFLINE AI</strong><br />
-      A USB-oriented local LLM launcher for Windows and Linux, designed around offline inference.<br /><br />
-      <a href="https://github.com/Rithishwaran1816/portable-offline-ai">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>J.A.R.V.I.S. AI ASSISTANT</strong><br />
-      A Flutter and FastAPI assistant exploring streamed conversations, AI integrations, and persistent context.<br /><br />
-      <a href="https://github.com/Rithishwaran1816/Ai-Assistant">Explore repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>COMPUTER VISION LAB</strong><br />
-      Real-time hand tracking and gesture-driven visual interactions using Python and computer vision.<br /><br />
-      <a href="https://github.com/Rithishwaran1816/Computer-vision">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>UAV 3D RECONSTRUCTION</strong><br />
-      Experiments in extracting spatial and 3D structure from aerial video and image sequences.<br /><br />
-      <a href="https://github.com/Rithishwaran1816/3d-rendering">Explore repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <strong>AQUAGUARD</strong><br />
-      An IoT-oriented water monitoring concept with telemetry and dashboard components.<br /><br />
-      <a href="https://github.com/Rithishwaran1816/Aquaguard">Explore repository →</a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/burgundy-project-gallery.svg" width="100%" alt="Burgundy and ivory gallery of selected engineering projects" />
+</div>
+
+| Project | Focus | Repository |
+|:--|:--|:--|
+| **Portable Offline AI** | Local LLM launcher for Windows and Linux | [Explore](https://github.com/Rithishwaran1816/portable-offline-ai) |
+| **J.A.R.V.I.S.** | Flutter + FastAPI AI assistant | [Explore](https://github.com/Rithishwaran1816/Ai-Assistant) |
+| **Computer Vision Lab** | Hand tracking and gesture interaction | [Explore](https://github.com/Rithishwaran1816/Computer-vision) |
+| **UAV 3D Reconstruction** | Spatial reconstruction experiments | [Explore](https://github.com/Rithishwaran1816/3d-rendering) |
+| **AquaGuard** | IoT water monitoring concept | [Explore](https://github.com/Rithishwaran1816/Aquaguard) |
 
 ## Technology stack
 

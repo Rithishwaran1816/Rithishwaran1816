@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+<title id="title">Selected engineering projects</title>
+<desc id="desc">Five warm ivory project tiles with burgundy labels and restrained antique gold details.</desc>
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F3ECE7"/></linearGradient>
+ <linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4A1F30"/><stop offset="1" stop-color="#8A3C56"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#4A1F30" flood-opacity=".10"/></filter>
+ <style>
+  .tile{fill:#fff;stroke:#E6DAD3;stroke-width:1.2;filter:url(#shadow)}
+  .title{font:700 20px Arial,Helvetica,sans-serif;fill:#4A1F30;letter-spacing:.5px}
+  .desc{font:14px Arial,Helvetica,sans-serif;fill:#786970}
+  .tag{font:700 10px Arial,Helvetica,sans-serif;fill:#9B405D;letter-spacing:1.8px}
+  .glyph{fill:none;stroke:#9B405D;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .gold{fill:#B18A58}
+  .card{transform-box:fill-box;transform-origin:center;transition:transform .25s ease,filter .25s ease}
+  .card:hover{transform:translateY(-5px);filter:drop-shadow(0 9px 12px #4A1F3022)}
+  @media(prefers-reduced-motion:reduce){.card{transition:none}}
+ </style>
+</defs>
+<rect x="1" y="1" width="1098" height="558" rx="22" fill="url(#paper)" stroke="#E6DAD3"/>
+<path d="M28 30H1072" stroke="#B18A58" stroke-width="2" opacity=".75"/>
+<text x="42" y="66" class="tag">A SELECTION OF BUILT &amp; EXPLORED SYSTEMS</text>
+<text x="42" y="101" style="font:700 28px Georgia,serif;fill:#4A1F30">Engineering, in practice.</text>
+<g class="card" transform="translate(34 130)">
+ <rect class="tile" width="500" height="166" rx="16"/>
+ <rect x="0" y="0" width="7" height="166" rx="3" fill="url(#wine)"/>
+ <g transform="translate(32 42)" class="glyph"><path d="M28 0L52 14V42L28 56L4 42V14Z"/><path d="M16 28H40M28 16V40"/><circle cx="28" cy="28" r="8" stroke="#B18A58"/></g>
+ <text x="112" y="54" class="tag">01 / LOCAL AI</text><text x="112" y="84" class="title">PORTABLE OFFLINE AI</text>
+ <text x="112" y="112" class="desc">USB-oriented local LLM launcher</text><text x="112" y="133" class="desc">for Windows and Linux.</text>
+ <circle cx="464" cy="28" r="4" class="gold"><animate attributeName="opacity" values=".45;1;.45" dur="3.5s" repeatCount="indefinite"/></circle>
+</g>
+<g class="card" transform="translate(566 130)">
+ <rect class="tile" width="500" height="166" rx="16"/>
+ <rect x="0" y="0" width="7" height="166" rx="3" fill="#9B405D"/>
+ <g transform="translate(32 42)" class="glyph"><path d="M28 2L51 12V31C51 45 41 54 28 60C15 54 5 45 5 31V12Z"/><path d="M17 30L25 38L40 21"/><path d="M28 2V12" stroke="#B18A58"/></g>
+ <text x="112" y="54" class="tag">02 / AI ASSISTANT</text><text x="112" y="84" class="title">J.A.R.V.I.S.</text>
+ <text x="112" y="112" class="desc">Flutter + FastAPI assistant with</text><text x="112" y="133" class="desc">streaming and persistent context.</text>
+</g>
+<g class="card" transform="translate(34 320)">
+ <rect class="tile" width="326" height="190" rx="16"/>
+ <rect x="0" y="0" width="7" height="190" rx="3" fill="#B18A58"/>
+ <g transform="translate(26 40)" class="glyph"><circle cx="29" cy="29" r="22"/><path d="M7 29H51M29 7C17 20 17 38 29 51M29 7C41 20 41 38 29 51"/><circle cx="44" cy="14" r="4" fill="#B18A58" stroke="none"/></g>
+ <text x="95" y="57" class="tag">03 / COMPUTER VISION</text><text x="26" y="112" class="title">VISION LAB</text>
+ <text x="26" y="143" class="desc">Hand tracking and gesture-led</text><text x="26" y="164" class="desc">visual interaction experiments.</text>
+</g>
+<g class="card" transform="translate(387 320)">
+ <rect class="tile" width="326" height="190" rx="16"/>
+ <rect x="0" y="0" width="7" height="190" rx="3" fill="#762F46"/>
+ <g transform="translate(26 40)" class="glyph"><path d="M5 42L22 10L38 34L49 18"/><path d="M5 50H53M22 10L29 17L38 34"/><circle cx="22" cy="10" r="4" fill="#B18A58"/><circle cx="49" cy="18" r="4" fill="#B18A58"/></g>
+ <text x="95" y="57" class="tag">04 / SPATIAL COMPUTING</text><text x="26" y="112" class="title">UAV 3D RECONSTRUCTION</text>
+ <text x="26" y="143" class="desc">Exploring spatial structure from</text><text x="26" y="164" class="desc">aerial imagery and video.</text>
+</g>
+<g class="card" transform="translate(740 320)">
+ <rect class="tile" width="326" height="190" rx="16"/>
+ <rect x="0" y="0" width="7" height="190" rx="3" fill="#9B405D"/>
+ <g transform="translate(26 40)" class="glyph"><path d="M28 4C18 18 9 27 9 38A19 19 0 0 0 47 38C47 27 38 18 28 4Z"/><path d="M19 39C20 47 27 50 34 47" stroke="#B18A58"/></g>
+ <text x="95" y="57" class="tag">05 / IOT</text><text x="26" y="112" class="title">AQUAGUARD</text>
+ <text x="26" y="143" class="desc">Water monitoring concept with</text><text x="26" y="164" class="desc">telemetry and dashboard elements.</text>
+</g>
+<text x="42" y="540" style="font:11px Arial,Helvetica,sans-serif;fill:#8B777D;letter-spacing:1.4px">BURGUNDY / IVORY / ANTIQUE GOLD</text>
+</svg>
