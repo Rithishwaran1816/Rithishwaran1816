@@ -109,13 +109,7 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
   Open to collaborating on AI applications, developer tools, and thoughtful software projects.
 
-  [Portfolio](https://rithishwaran.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rithishwarank18/) · [Zyphora Creations](https://github.com/zyphora-creations)
-
-  <sub>Warm ivory · Burgundy · Antique gold · Made with curiosity</sub>
-
-  <br /><br />
-
-  <a href="https://github.com/Rithishwaran1816">GitHub</a> &nbsp;·&nbsp; <a href="https://rithishwaran.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rithishwarank18/">LinkedIn</a>
+  <a href="https://github.com/Rithishwaran1816">GitHub</a> &nbsp;·&nbsp; <a href="https://rithishwaran.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rithishwarank18/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/zyphora-creations">Zyphora Creations</a>
 
 </div>
 
