@@ -124,7 +124,13 @@ def render_svg(rows):
         '<text x="28" y="54">01010011 01010100 01010010 01000101 01000001 01001101</text>',
         '<text x="28" y="80">[ git ] --&gt; [ build ] --&gt; [ test ] --&gt; [ ship ] --&gt; [ repeat ]</text>',
         '<text x="28" y="106">:: . * + # @ # + * . :: . * + # @ # + * . :: . * + # @ #</text></g>',
-        '<rect x="-170" y="0" width="145" height="' + str(height) + '" fill="url(#scan)"><animate attributeName="x" values="-170;1180;-170" dur="8s" repeatCount="indefinite"/></rect>',
+        '<rect x="-220" y="0" width="190" height="' + str(height) + '" fill="url(#scan)"><animate attributeName="x" values="-220;1180;-220" dur="5s" repeatCount="indefinite"/></rect>',
+        '<g font-family="monospace" font-size="12" fill="#D8B77E">',
+        '<text x="28" y="128">[ SYSTEM ] <tspan fill="#FFF6EF">STREAMING ACTIVITY</tspan><animate attributeName="opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/></text>',
+        '<text x="410" y="128" fill="#B45C76">0101 :: 1100 :: 0101 :: 1010<animate attributeName="x" values="410;455;410" dur="4s" repeatCount="indefinite"/></text>',
+        '<text x="28" y="164" fill="#D8B77E">root@profile:~$ tail -f activity.log</text>',
+        '<rect x="330" y="151" width="8" height="15" fill="#D8B77E"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>',
+        '</g>',
         '<g font-family="monospace"><text x="28" y="31" fill="#D8B77E" font-size="11" letter-spacing="2">OBSIDIAN / ACTIVITY.STREAM</text>',
         '<text x="1070" y="31" fill="#D8B77E" font-size="11" text-anchor="end">PUBLIC EVENTS</text>',
         '<circle cx="1047" cy="27" r="4" fill="#D8B77E"><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" repeatCount="indefinite"/></circle></g>',
@@ -142,9 +148,10 @@ def render_svg(rows):
         tag = escape(item["tag"])
         parts.extend([
             f'<path d="M35 {y-9} V{y+28}" stroke="#684052" stroke-width="1.5"/>',
-            f'<circle cx="35" cy="{y+1}" r="4" fill="#D8B77E"><animate attributeName="r" values="3;5;3" dur="{2.2 + index*.13:.2f}s" repeatCount="indefinite"/></circle>',
+            f'<circle cx="35" cy="{y+1}" r="4" fill="#D8B77E"><animate attributeName="r" values="3;6;3" dur="{1.5 + index*.17:.2f}s" repeatCount="indefinite"/><animate attributeName="opacity" values=".45;1;.45" dur="{1.5 + index*.17:.2f}s" repeatCount="indefinite"/></circle>',
             f'<text x="55" y="{y+5}" fill="#D8B77E" font-family="monospace" font-size="10" letter-spacing="1">{tag}</text>',
-            f'<text x="180" y="{y+5}" fill="#FFF6EF" font-family="monospace" font-size="14">{title[:88]}</text>',
+            f'<text x="180" y="{y+5}" fill="#FFF6EF" font-family="monospace" font-size="14" opacity="0">{title[:88]}<animate attributeName="opacity" values="0;1;1" keyTimes="0;.18;1" dur="1.8s" begin="{index*.22:.2f}s" repeatCount="indefinite"/></text>',
+            f'<text x="180" y="{y+5}" fill="#D8B77E" font-family="monospace" font-size="14" opacity="0">›<animate attributeName="opacity" values="1;0" dur=".65s" begin="{index*.22:.2f}s" repeatCount="indefinite"/></text>',
             f'<text x="180" y="{y+25}" fill="#C9AEB8" font-family="monospace" font-size="11">{repo[:48]}  ·  {date}</text>',
             f'<text x="1065" y="{y+5}" fill="#B45C76" font-family="monospace" font-size="12" text-anchor="end">0{index+1}</text>',
         ])
