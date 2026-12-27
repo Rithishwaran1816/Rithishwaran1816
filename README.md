@@ -77,6 +77,12 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
 GitHub maintains the authoritative contribution calendar on my [profile page](https://github.com/Rithishwaran1816). Visit it to see the contribution grid and repository activity directly from GitHub.
 
+### Recent engineering activity
+
+<!-- RECENT-ACTIVITY:START -->
+_The timeline will populate after the first scheduled workflow run. You can also trigger it manually from the Actions tab._
+<!-- RECENT-ACTIVITY:END -->
+
 ### What I'm building around
 
 - **AI & intelligent applications:** Agentic workflows, LLM-powered tools, and practical automation.
