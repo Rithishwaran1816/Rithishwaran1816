@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="104" viewBox="0 0 1100 104" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering signal</title>
+  <desc id="desc">A warm ivory panel with a softly animated burgundy waveform and antique gold marker.</desc>
+  <defs>
+    <linearGradient id="signalLine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4A1F30"/><stop offset=".58" stop-color="#9B405D"/><stop offset="1" stop-color="#B18A58"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1098" height="102" rx="14" fill="#F7F4F0" stroke="#D9C9C1"/>
+  <circle cx="34" cy="34" r="5" fill="#762F46"><animate attributeName="opacity" values=".45;1;.45" dur="3.2s" repeatCount="indefinite"/></circle>
+  <text x="52" y="39" fill="#4A1F30" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">ENGINEERING MODE</text>
+  <text x="34" y="72" fill="#8B777D" font-family="monospace" font-size="11" letter-spacing="1">BUILD / EXPLORE / SHIP</text>
+  <path d="M360 52H430L445 52L457 34L472 70L488 42L502 52H550L564 52L577 39L590 65L604 52H670L685 52L699 29L715 74L730 52H1065" fill="none" stroke="url(#signalLine)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="650" stroke-dashoffset="650">
+    <animate attributeName="stroke-dashoffset" values="650;0" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="1065" cy="52" r="4" fill="#B18A58"><animate attributeName="r" values="3;5;3" dur="3.5s" repeatCount="indefinite"/></circle>
+</svg>
