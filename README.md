@@ -28,6 +28,8 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 - **Exploring:** Local LLM systems, computer vision, cloud architecture, and spatial computing.
 - **Interested in:** Open-source engineering, useful automation, and reliable software design.
 
+---
+
 ## Selected projects
 
 <div align="center">
@@ -42,6 +44,8 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 | **UAV 3D Reconstruction** | Spatial reconstruction experiments | [Explore](https://github.com/Rithishwaran1816/3d-rendering) |
 | **AquaGuard** | IoT water monitoring concept | [Explore](https://github.com/Rithishwaran1816/Aquaguard) |
 
+---
+
 ## Technology stack
 
 <div align="center">
@@ -49,6 +53,8 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 </div>
 
 **Quick text reference:** Python · JavaScript · TypeScript · Dart · Java · OpenCV · PyTorch · FastAPI · Flask · React · Next.js · Flutter · PostgreSQL · MongoDB · Supabase · Firebase · Docker · Linux · Git · GitHub
+
+---
 
 ## GitHub activity
 
@@ -93,6 +99,8 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
 <sub>Metrics and language rankings are supplied by third-party services and may be delayed, cached, or unavailable. Contribution activity reflects GitHub-recorded events, not a live feed. The contribution snake refreshes through GitHub Actions.</sub>
 
+---
+
 ## Connect
 
 <div align="center">
@@ -105,4 +113,12 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
   <sub>Warm ivory · Burgundy · Antique gold · Made with curiosity</sub>
 
+  <br /><br />
+
+  <a href="https://github.com/Rithishwaran1816">GitHub</a> &nbsp;·&nbsp; <a href="https://rithishwaran.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rithishwarank18/">LinkedIn</a>
+
+</div>
+
+<div align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Animated ivory and burgundy closing banner: Build with curiosity. Keep learning. Keep creating." />
 </div>
