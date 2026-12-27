@@ -20,13 +20,14 @@
 
 ## About
 
-I build software that connects intelligent systems with practical use cases. My work spans agentic AI, LLM-powered applications, full-stack platforms, and cross-platform mobile development.
+I'm an IT undergraduate and software developer focused on building practical products with AI and modern web technologies. I work across **agentic AI, large language models (LLMs), Python, full-stack development, and cross-platform applications**.
 
-As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**, I explore digital products ranging from AI assistants and chatbots to web applications and mobile experiences.
+As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**, I work on digital products including AI assistants, chatbots, websites, and mobile applications.
 
-- **Building:** AI-powered applications, autonomous workflows, and full-stack products.
-- **Exploring:** Local LLM systems, computer vision, cloud architecture, and spatial computing.
-- **Interested in:** Open-source engineering, useful automation, and reliable software design.
+- **Building:** AI agents, LLM-powered applications, APIs, and full-stack products.
+- **Working with:** Python, FastAPI, Flutter, JavaScript/TypeScript, databases, and Linux.
+- **Exploring:** Cloud engineering, computer vision, local AI systems, and spatial computing.
+- **Interested in:** Open-source software, developer tools, automation, and dependable system design.
 
 ---
 
