@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+  <title id="title">Technology stack</title>
+  <desc id="desc">A warm ivory technology map with grouped language, AI and application, data, and engineering tools.</desc>
+  <defs>
+    <style>
+      .bg{fill:#F7F4F0}.card{fill:#FFFFFF;stroke:#E8DFD8;stroke-width:1.5}
+      .eyebrow{font:600 11px 'Inter',Arial,sans-serif;letter-spacing:2px;fill:#9A7B70}
+      .heading{font:700 19px 'Inter',Arial,sans-serif;fill:#4A1F30}
+      .chip{fill:#F7F4F0;stroke:#E8DFD8;stroke-width:1}
+      .chiptext{font:600 13px 'Inter',Arial,sans-serif;fill:#5B3945}
+      .accent{fill:#762F46}.gold{fill:#B18A58}
+      .line{stroke:#B18A58;stroke-width:2;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1000" height="430" rx="22"/>
+  <text x="38" y="42" class="eyebrow">TOOLS I WORK WITH</text>
+  <text x="38" y="72" class="heading" font-size="24">A practical, evolving toolkit</text>
+  <circle cx="952" cy="43" r="5" class="gold">
+    <animate attributeName="opacity" values=".35;1;.35" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M38 88 H962" class="line" opacity=".55"/>
+  <g transform="translate(28 108)">
+    <rect class="card" width="456" height="132" rx="15"/>
+    <rect class="accent" width="5" height="132" rx="2"/>
+    <text x="22" y="30" class="eyebrow">01 / FOUNDATIONS</text>
+    <text x="22" y="57" class="heading">Languages &amp; web</text>
+    <g transform="translate(22 76)">
+      <rect class="chip" width="82" height="34" rx="9"/><text class="chiptext" x="41" y="22" text-anchor="middle">Python</text>
+      <rect class="chip" x="91" width="96" height="34" rx="9"/><text class="chiptext" x="139" y="22" text-anchor="middle">JavaScript</text>
+      <rect class="chip" x="196" width="90" height="34" rx="9"/><text class="chiptext" x="241" y="22" text-anchor="middle">TypeScript</text>
+      <rect class="chip" x="295" width="62" height="34" rx="9"/><text class="chiptext" x="326" y="22" text-anchor="middle">Dart</text>
+      <rect class="chip" x="366" width="68" height="34" rx="9"/><text class="chiptext" x="400" y="22" text-anchor="middle">Java</text>
+    </g>
+  </g>
+  <g transform="translate(516 108)">
+    <rect class="card" width="456" height="132" rx="15"/>
+    <rect class="gold" width="5" height="132" rx="2"/>
+    <text x="22" y="30" class="eyebrow">02 / INTELLIGENCE &amp; APPS</text>
+    <text x="22" y="57" class="heading">AI, backend &amp; frontend</text>
+    <g transform="translate(22 76)">
+      <rect class="chip" width="76" height="34" rx="9"/><text class="chiptext" x="38" y="22" text-anchor="middle">OpenCV</text>
+      <rect class="chip" x="85" width="86" height="34" rx="9"/><text class="chiptext" x="128" y="22" text-anchor="middle">PyTorch</text>
+      <rect class="chip" x="180" width="86" height="34" rx="9"/><text class="chiptext" x="223" y="22" text-anchor="middle">FastAPI</text>
+      <rect class="chip" x="275" width="64" height="34" rx="9"/><text class="chiptext" x="307" y="22" text-anchor="middle">Flask</text>
+      <rect class="chip" x="348" width="84" height="34" rx="9"/><text class="chiptext" x="390" y="22" text-anchor="middle">Flutter</text>
+    </g>
+  </g>
+  <g transform="translate(28 258)">
+    <rect class="card" width="456" height="132" rx="15"/>
+    <rect class="gold" width="5" height="132" rx="2"/>
+    <text x="22" y="30" class="eyebrow">03 / DATA &amp; SERVICES</text>
+    <text x="22" y="57" class="heading">Storage &amp; platforms</text>
+    <g transform="translate(22 76)">
+      <rect class="chip" width="104" height="34" rx="9"/><text class="chiptext" x="52" y="22" text-anchor="middle">PostgreSQL</text>
+      <rect class="chip" x="113" width="92" height="34" rx="9"/><text class="chiptext" x="159" y="22" text-anchor="middle">MongoDB</text>
+      <rect class="chip" x="214" width="92" height="34" rx="9"/><text class="chiptext" x="260" y="22" text-anchor="middle">Supabase</text>
+      <rect class="chip" x="315" width="106" height="34" rx="9"/><text class="chiptext" x="368" y="22" text-anchor="middle">Firebase</text>
+    </g>
+  </g>
+  <g transform="translate(516 258)">
+    <rect class="card" width="456" height="132" rx="15"/>
+    <rect class="accent" width="5" height="132" rx="2"/>
+    <text x="22" y="30" class="eyebrow">04 / ENGINEERING WORKFLOW</text>
+    <text x="22" y="57" class="heading">Systems &amp; collaboration</text>
+    <g transform="translate(22 76)">
+      <rect class="chip" width="80" height="34" rx="9"/><text class="chiptext" x="40" y="22" text-anchor="middle">Docker</text>
+      <rect class="chip" x="89" width="76" height="34" rx="9"/><text class="chiptext" x="127" y="22" text-anchor="middle">Linux</text>
+      <rect class="chip" x="174" width="60" height="34" rx="9"/><text class="chiptext" x="204" y="22" text-anchor="middle">Git</text>
+      <rect class="chip" x="243" width="84" height="34" rx="9"/><text class="chiptext" x="285" y="22" text-anchor="middle">GitHub</text>
+      <rect class="chip" x="336" width="88" height="34" rx="9"/><text class="chiptext" x="380" y="22" text-anchor="middle">Next.js</text>
+    </g>
+  </g>
+  <text x="38" y="414" class="eyebrow">LEARNING BY BUILDING · NOT BY BADGES</text>
+</svg>
