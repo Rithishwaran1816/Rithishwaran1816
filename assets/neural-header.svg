@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Rithishwaran K — Neural Systems Builder</title>
+  <desc id="desc">A dark neural network visualization with connected nodes and a cyan-violet core.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070A12"/><stop offset=".55" stop-color="#0B1020"/><stop offset="1" stop-color="#090B14"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#55D6E8"/><stop offset=".55" stop-color="#A78BFA"/><stop offset="1" stop-color="#C4A7FF"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#A78BFA" stop-opacity=".24"/><stop offset="1" stop-color="#55D6E8" stop-opacity="0"/></radialGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#A7B2D0" stroke-opacity=".07" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/><rect width="1200" height="340" rx="18" fill="url(#grid)"/><ellipse cx="870" cy="160" rx="310" ry="230" fill="url(#halo)"/>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.4"><path d="M720 70L825 110L930 65L1040 120L1130 78"/><path d="M700 155L810 205L920 150L1035 205L1150 165"/><path d="M745 260L845 225L955 275L1060 235L1155 285"/><path d="M825 110L810 205L845 225M930 65L920 150L955 275M1040 120L1035 205L1060 235"/><path d="M720 70L700 155L745 260M1130 78L1150 165L1155 285"/><path d="M825 110L920 150L1035 205M810 205L920 150L1060 235"/></g>
+  <g fill="#55D6E8" filter="url(#softGlow)"><circle cx="720" cy="70" r="3"/><circle cx="700" cy="155" r="3"/><circle cx="745" cy="260" r="3"/><circle cx="825" cy="110" r="4"/><circle cx="810" cy="205" r="3"/><circle cx="845" cy="225" r="3"/><circle cx="930" cy="65" r="3"/><circle cx="920" cy="150" r="4"/><circle cx="955" cy="275" r="3"/></g>
+  <g fill="#A78BFA" filter="url(#softGlow)"><circle cx="1040" cy="120" r="4"/><circle cx="1035" cy="205" r="3"/><circle cx="1060" cy="235" r="3"/><circle cx="1130" cy="78" r="3"/><circle cx="1150" cy="165" r="4"/><circle cx="1155" cy="285" r="3"/></g>
+  <g transform="translate(965 168)" fill="none" stroke="url(#accent)" stroke-width="2" filter="url(#softGlow)"><circle r="48" stroke-opacity=".6"/><circle r="32" stroke-opacity=".8" stroke-dasharray="5 8"/><path d="M0-22L19-11L19 11L0 22L-19 11L-19-11Z"/><circle r="7" fill="#E6E8F0" stroke="none"/></g>
+  <path d="M64 58H95M64 58V89M1136 58H1105M1136 58V89M64 282H95M64 282V251M1136 282H1105M1136 282V251" stroke="url(#accent)" stroke-width="2" stroke-opacity=".8" fill="none"/>
+  <text x="92" y="105" fill="#55D6E8" font-family="monospace" font-size="14" letter-spacing="4">NEURAL SYSTEMS / ENGINEERING LOG</text>
+  <text x="88" y="177" fill="#F4F5FA" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="1">RITHISHWARAN K</text>
+  <rect x="92" y="198" width="390" height="3" rx="2" fill="url(#accent)"/><text x="92" y="239" fill="#D8DCEE" font-family="Arial, Helvetica, sans-serif" font-size="21">Founder @ Zyphora Creations</text>
+  <text x="92" y="272" fill="#9BA7C2" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1">AGENTIC AI · FULL-STACK · INTELLIGENT PRODUCTS</text>
+  <text x="92" y="310" fill="#55D6E8" font-family="monospace" font-size="11" letter-spacing="2">BUILDING SYSTEMS THAT CONNECT IDEAS TO REAL-WORLD IMPACT</text>
+</svg>
