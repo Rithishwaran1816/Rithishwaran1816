@@ -1,5 +1,4 @@
 <div align="center">
-
   <img src="./assets/burgundy-ivory-header.svg" width="100%" alt="Rithishwaran K — Burgundy and ivory animated developer banner" />
 
   <br />
@@ -13,7 +12,6 @@
   <br /><br />
 
   <img src="./assets/burgundy-signal.svg" width="100%" alt="Animated burgundy engineering signal" />
-
 </div>
 
 ---
@@ -67,44 +65,32 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
 ---
 
-## GitHub activity
-
-<div align="center">
-  <img src="./assets/obsidian-contribution-dashboard.svg" width="100%" alt="Animated Obsidian contribution dashboard header" />
-</div>
-
-### Profile overview
+## GitHub activity & engineering focus
 
 <div align="center">
   <a href="https://github.com/Rithishwaran1816">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Rithishwaran1816&show_icons=true&hide_border=true&bg_color=101014&title_color=D8B77E&icon_color=B45C76&text_color=F5EDE8&rank_icon=github&include_all_commits=true" alt="GitHub profile overview and contribution statistics" />
-  </a>
-  <a href="https://github.com/Rithishwaran1816">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rithishwaran1816&layout=compact&hide_border=true&bg_color=101014&title_color=D8B77E&text_color=F5EDE8&langs_count=8" alt="Most used programming languages on GitHub" />
+    <img src="./assets/obsidian-contribution-dashboard.svg" width="100%" alt="Obsidian engineering dashboard showing development focus and build workflow" />
   </a>
 </div>
 
-### Contribution timeline
+### Explore my GitHub activity
 
-<div align="center">
-  <a href="https://github.com/Rithishwaran1816">
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rithishwaran1816&bg_color=101014&color=E8DDE0&line=B45C76&point=D8B77E&area=true&area_color=4A1F30&hide_border=true&custom_title=Contribution%20activity" alt="GitHub contribution activity timeline" />
-  </a>
-</div>
+GitHub maintains the authoritative contribution calendar on my [profile page](https://github.com/Rithishwaran1816). Visit it to see the contribution grid and repository activity directly from GitHub.
 
-### Consistency & contribution grid
+### What I'm building around
 
-<div align="center">
-  <a href="https://github.com/Rithishwaran1816">
-    <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=Rithishwaran1816&hide_border=true&background=101014&ring=B45C76&fire=D8B77E&currStreakLabel=D8B77E&sideLabels=E8DDE0&dates=BDA9B0" alt="GitHub contribution streak statistics" />
-  </a>
-  <br /><br />
-  <a href="https://github.com/Rithishwaran1816">
-    <img width="98%" src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution grid snake" />
-  </a>
-</div>
+- **AI & intelligent applications:** Agentic workflows, LLM-powered tools, and practical automation.
+- **Full-stack engineering:** Cross-platform apps, APIs, web interfaces, and data-backed services.
+- **Systems & infrastructure:** Linux, local AI runtimes, cloud engineering, and dependable application foundations.
+- **Applied exploration:** Computer vision, spatial computing, and real-world technology prototypes.
 
-<sub>Statistics, language rankings, activity graphs and streaks are supplied by third-party services and may be delayed, cached, or unavailable. The contribution graph reflects GitHub-recorded activity, not a live feed. The contribution snake refreshes through GitHub Actions.</sub>
+### How I approach a project
+
+**Explore → Design → Build → Test → Iterate**
+
+I aim to understand the problem first, build a working foundation, validate the important paths, document the result, and improve it through iteration.
+
+<sub>This section is a self-hosted profile overview, not a live metrics feed. The contribution calendar and repository activity are linked directly to GitHub to avoid unreliable third-party statistics embeds.</sub>
 
 ---
 
@@ -117,7 +103,6 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
   Open to collaborating on AI applications, developer tools, and thoughtful software projects.
 
   <a href="https://github.com/Rithishwaran1816">GitHub</a> &nbsp;·&nbsp; <a href="https://rithishwaran.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rithishwarank18/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/zyphora-creations">Zyphora Creations</a>
-
 </div>
 
 <div align="center">
