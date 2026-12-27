@@ -45,20 +45,10 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 ## Technology stack
 
 <div align="center">
-
-  **LANGUAGES**
-
-  <img src="https://skillicons.dev/icons?i=python,ts,js,dart,java,html,css" alt="Python, TypeScript, JavaScript, Dart, Java, HTML and CSS" />
-
-  **AI · BACKEND · MOBILE**
-
-  <img src="https://skillicons.dev/icons?i=opencv,pytorch,fastapi,flask,react,nextjs,flutter" alt="OpenCV, PyTorch, FastAPI, Flask, React, Next.js and Flutter" />
-
-  **DATA · PLATFORMS · TOOLS**
-
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase,docker,linux,git,github" alt="PostgreSQL, MongoDB, Supabase, Firebase, Docker, Linux, Git and GitHub" />
-
+  <img src="./assets/burgundy-tech-stack.svg" width="100%" alt="Technology stack grouped into languages and web, AI and applications, data and services, and engineering workflow" />
 </div>
+
+**Quick text reference:** Python · JavaScript · TypeScript · Dart · Java · OpenCV · PyTorch · FastAPI · Flask · React · Next.js · Flutter · PostgreSQL · MongoDB · Supabase · Firebase · Docker · Linux · Git · GitHub
 
 ## GitHub activity
 
