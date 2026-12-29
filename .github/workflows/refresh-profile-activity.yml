@@ -7,6 +7,7 @@ on:
       - main
     paths:
       - "scripts/update_activity.py"
+      - "scripts/generate_ascii_animation.py"
       - ".github/workflows/refresh-profile-activity.yml"
   schedule:
     - cron: "17 */6 * * *"
