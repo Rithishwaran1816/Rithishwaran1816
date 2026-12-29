@@ -42,16 +42,17 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 ## Selected projects
 
 <div align="center">
-  <img src="./assets/burgundy-project-gallery.svg" width="100%" alt="Burgundy and ivory gallery of selected engineering projects" />
+  <img src="./assets/burgundy-project-gallery.svg" width="100%" alt="Four featured engineering projects: Portable Offline AI, J.A.R.V.I.S., Hand-Tracking Magic Portal, and 3D Rendering Lab" />
 </div>
 
-| Project | Focus | Repository |
-|:--|:--|:--|
-| **Portable Offline AI** | Local LLM launcher for Windows and Linux | [Explore](https://github.com/Rithishwaran1816/portable-offline-ai) |
-| **J.A.R.V.I.S.** | Flutter + FastAPI AI assistant | [Explore](https://github.com/Rithishwaran1816/Ai-Assistant) |
-| **Computer Vision Lab** | Hand tracking and gesture interaction | [Explore](https://github.com/Rithishwaran1816/Computer-vision) |
-| **UAV 3D Reconstruction** | Spatial reconstruction experiments | [Explore](https://github.com/Rithishwaran1816/3d-rendering) |
-| **AquaGuard** | IoT water monitoring concept | [Explore](https://github.com/Rithishwaran1816/Aquaguard) |
+| Featured project | What it explores | Stack / focus | Repository |
+|:--|:--|:--|:--|
+| **Portable Offline AI** | USB-oriented local LLM launcher for Windows and Linux | Python · Bash · llama.cpp · GGUF | [Explore](https://github.com/Rithishwaran1816/portable-offline-ai) |
+| **J.A.R.V.I.S.** | Flutter assistant with FastAPI backend and NVIDIA model API | Flutter · FastAPI · NVIDIA Nemotron | [Explore](https://github.com/Rithishwaran1816/Ai-Assistant) |
+| **Hand-Tracking Magic Portal** | Real-time hand tracking, gesture controls, and visual effects | Python · OpenCV · MediaPipe | [Explore](https://github.com/Rithishwaran1816/Computer-vision) |
+| **3D Rendering Lab** | 3D visualization and spatial reconstruction experiments | 3D · Visualization · Experiments | [Explore](https://github.com/Rithishwaran1816/3d-rendering) |
+
+*These are selected repositories and experiments, not a claim that every project is production-ready.*
 
 ---
 
