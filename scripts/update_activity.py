@@ -190,7 +190,7 @@ def main():
     refreshed = datetime.now(timezone.utc).strftime("%d %b %Y, %H:%M UTC")
     section = "\n".join([
         '<div align="center">',
-        '  <img src="./assets/obsidian-ascii-activity.svg" width="100%" alt="Animated ASCII terminal timeline of recent public GitHub events" />',
+        '  <img src="./assets/obsidian-ascii-activity.gif" width="100%" alt="Frame-by-frame animated ASCII terminal with a rotating wireframe cube and recent public GitHub events" />',
         '</div>',
         "",
         render_markdown(rows),

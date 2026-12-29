@@ -81,7 +81,7 @@ GitHub maintains the authoritative contribution calendar on my [profile page](ht
 
 <!-- RECENT-ACTIVITY:START -->
 <div align="center">
-  <img src="./assets/obsidian-ascii-activity.svg" width="100%" alt="Animated ASCII terminal timeline of recent public GitHub events" />
+  <img src="./assets/obsidian-ascii-activity.gif" width="100%" alt="Frame-by-frame animated ASCII terminal with a rotating wireframe cube and activity stream" />
 </div>
 
 <details>
