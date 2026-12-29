@@ -31,5 +31,18 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A profile-3d-contrib
           if git commit -m "chore: update 3D contribution graph"; then
-            git push origin main
+            # Another workflow may update main while this job is generating files.
+            # Rebase onto the newest main and retry a rejected push safely.
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                echo "3D contribution graph published."
+                exit 0
+              fi
+              echo "Push attempt $attempt was rejected; retrying after fetching main."
+              sleep 2
+            done
+            echo "Unable to publish 3D contribution graph after 3 attempts."
+            exit 1
           fi
