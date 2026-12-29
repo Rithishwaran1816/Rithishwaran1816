@@ -12,6 +12,16 @@
   <br /><br />
 
   <img src="./assets/burgundy-signal.svg" width="100%" alt="Animated burgundy engineering signal" />
+
+  <br />
+
+  <a href="#about">01 · ABOUT</a> &nbsp; / &nbsp;
+  <a href="#engineering-journey">02 · JOURNEY</a> &nbsp; / &nbsp;
+  <a href="#engineering-console">03 · CONSOLE</a> &nbsp; / &nbsp;
+  <a href="#selected-projects">04 · PROJECTS</a> &nbsp; / &nbsp;
+  <a href="#technology-stack">05 · TOOLKIT</a> &nbsp; / &nbsp;
+  <a href="#github-activity--engineering-focus">06 · ACTIVITY</a> &nbsp; / &nbsp;
+  <a href="#connect">07 · CONNECT</a>
 </div>
 
 ---
