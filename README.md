@@ -24,6 +24,10 @@
   <a href="#connect">07 · CONNECT</a>
 </div>
 
+<div align="center">
+  <img src="./assets/obsidian-identity-signature.svg" width="100%" alt="Animated personal identity mark with a prominent R monogram and Rithishwaran signature" />
+</div>
+
 ---
 
 ## About
