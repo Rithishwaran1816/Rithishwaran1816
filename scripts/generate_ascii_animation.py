@@ -76,14 +76,19 @@ def make_frame(frame):
 
     # Animated terminal panel and typewriter cursor.
     draw.line((425, 58, 425, 250), fill=(72, 48, 61), width=1)
-    draw.text((460, 67), "root@profile:~$ tail -f activity.log", font=FONT, fill=GOLD)
-    draw.text((460, 105), "[ STREAM ]", font=SMALL, fill=WINE)
-    draw.text((555, 102), "recent engineering activity", font=FONT, fill=IVORY)
-    draw.text((460, 143), "01  git commit  --  build / test / ship", font=FONT, fill=(201, 174, 184))
-    draw.text((460, 177), "02  agentic systems  ::  full-stack apps", font=FONT, fill=(201, 174, 184))
-    draw.text((460, 211), "03  linux / cloud / computer vision", font=FONT, fill=(201, 174, 184))
-    cursor_x = 460 + (frame % 22) * 9
-    draw.rectangle((cursor_x, 243, cursor_x+8, 259), fill=GOLD if frame % 2 == 0 else (72, 48, 61))
+    draw.text((460, 67), "root@profile:~$ identity --reveal", font=FONT, fill=GOLD)
+    # Typewriter-style identity reveal. The full name remains visible for the final frames.
+    identity = "RITHISHWARAN"
+    visible = min(len(identity), max(0, (frame * len(identity)) // 18 + 1))
+    revealed = identity[:visible]
+    draw.text((460, 101), revealed, font=TITLE, fill=IVORY)
+    name_width = draw.textlength(revealed, font=TITLE)
+    if frame % 2 == 0 and visible < len(identity):
+        draw.rectangle((int(460 + name_width + 5), 105, int(460 + name_width + 13), 129), fill=GOLD)
+    draw.text((460, 143), "[ IDENTITY ]  RITHISHWARAN", font=SMALL, fill=WINE)
+    draw.text((460, 174), "01  git commit  --  build / test / ship", font=FONT, fill=(201, 174, 184))
+    draw.text((460, 205), "02  agentic systems :: full-stack apps", font=FONT, fill=(201, 174, 184))
+    draw.text((460, 236), "03  linux / cloud / computer vision", font=FONT, fill=(201, 174, 184))
     draw.text((28, 267), "ROTATING ASCII GEOMETRY  //  FRAME-BY-FRAME RENDER", font=SMALL, fill=MUTED)
     draw.text((W-28, 267), "AUTO-REFRESHED BY GITHUB ACTIONS", font=SMALL, fill=MUTED, anchor="ra")
 
