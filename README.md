@@ -81,30 +81,30 @@ GitHub maintains the authoritative contribution calendar on my [profile page](ht
 
 <!-- RECENT-ACTIVITY:START -->
 <div align="center">
-  <img src="./assets/obsidian-ascii-activity.gif" width="100%" alt="Frame-by-frame animated ASCII terminal with a rotating wireframe cube and activity stream" />
+  <img src="./assets/obsidian-ascii-activity.gif" width="100%" alt="Frame-by-frame animated ASCII terminal with a rotating wireframe cube and recent public GitHub events" />
 </div>
 
 <details>
 <summary>Open accessible event links</summary>
 
-- `├──` **[Pushed 0 commits](https://github.com/Rithishwaran1816/Rithishwaran1816)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>27 Dec 2026 · 10:18 UTC</sub>
-- `├──` **[Pushed 0 commits](https://github.com/Rithishwaran1816/Rithishwaran1816)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>27 Dec 2026 · 10:16 UTC</sub>
-- `├──` **[Created branch design/obsidian-terminal-activity-v1](https://github.com/Rithishwaran1816/Rithishwaran1816)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>27 Dec 2026 · 10:10 UTC</sub>
-- `├──` **[Pushed 0 commits](https://github.com/Rithishwaran1816/Rithishwaran1816)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>27 Dec 2026 · 09:47 UTC</sub>
-- `├──` **[Created branch polish/burgundy-profile-footer-v1](https://github.com/Rithishwaran1816/Rithishwaran1816)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>27 Dec 2026 · 09:39 UTC</sub>
-- `├──` **[Created branch design/burgundy-activity-dashboard-v1](https://github.com/Rithishwaran1816/Rithishwaran1816)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>27 Dec 2026 · 09:38 UTC</sub>
+- `├──` **[Merged PR #21: Untitled](https://github.com/Rithishwaran1816/Rithishwaran1816)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 08:22 UTC</sub>
+- `├──` **[Opened PR #21: Untitled](https://github.com/Rithishwaran1816/Rithishwaran1816)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 08:20 UTC</sub>
+- `├──` **[Merged PR #20: Untitled](https://github.com/Rithishwaran1816/Rithishwaran1816)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 08:20 UTC</sub>
+- `├──` **[Opened PR #20: Untitled](https://github.com/Rithishwaran1816/Rithishwaran1816)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 08:18 UTC</sub>
+- `├──` **[Merged PR #19: Untitled](https://github.com/Rithishwaran1816/Rithishwaran1816)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 08:17 UTC</sub>
+- `├──` **[Opened PR #19: Untitled](https://github.com/Rithishwaran1816/Rithishwaran1816)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 08:16 UTC</sub>
 - `└──` **[Pushed 0 commits](https://github.com/Rithishwaran1816/Rithishwaran1816)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>27 Dec 2026 · 09:36 UTC</sub>
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>27 Dec 2026 · 10:18 UTC</sub>
 
 </details>
 
-<sub>Automatically refreshed from GitHub's public events feed · Last updated: 29 Dec 2026, 07:20 UTC · Public events only.</sub>
+<sub>Automatically refreshed from GitHub's public events feed · Last updated: 29 Dec 2026, 08:23 UTC · Public events only.</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 ### What I'm building around
