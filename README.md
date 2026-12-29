@@ -109,24 +109,24 @@ GitHub maintains the authoritative contribution calendar on my [profile page](ht
 <details>
 <summary>Open accessible event links</summary>
 
-- `├──` **[Merged PR #23: Improve recent activity titles, links, and push counts](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/23)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 09:13 UTC</sub>
-- `├──` **[Opened PR #23: Improve recent activity titles, links, and push counts](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/23)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 09:12 UTC</sub>
-- `├──` **[Merged PR #22: Make 3D contribution publishing resilient to concurrent updates](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/22)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 09:11 UTC</sub>
-- `├──` **[Pushed 1 commit](https://github.com/Rithishwaran1816/Rithishwaran1816/commit/86b4c08)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 08:20 UTC</sub>
-- `├──` **[Opened PR #22: Make 3D contribution publishing resilient to concurrent updates](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/22)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 08:41 UTC</sub>
-- `├──` **[Merged PR #21: Prevent concurrent profile workflows from racing on main](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/21)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 08:22 UTC</sub>
-- `└──` **[Opened PR #21: Prevent concurrent profile workflows from racing on main](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/21)**
-  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 08:20 UTC</sub>
+- `├──` **[Merged PR #30: Add animated name reveal to ASCII profile animation](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/30)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 10:07 UTC</sub>
+- `├──` **[Opened PR #30: Add animated name reveal to ASCII profile animation](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/30)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 10:07 UTC</sub>
+- `├──` **[Merged PR #29: Refresh technology stack image in profile README](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/29)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 10:02 UTC</sub>
+- `├──` **[Opened PR #29: Refresh technology stack image in profile README](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/29)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 09:44 UTC</sub>
+- `├──` **[Merged PR #28: Make technology stack SVG XML entity-free](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/28)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 09:43 UTC</sub>
+- `├──` **[Opened PR #28: Make technology stack SVG XML entity-free](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/28)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 09:42 UTC</sub>
+- `└──` **[Merged PR #27: Fix broken technology stack SVG rendering](https://github.com/Rithishwaran1816/Rithishwaran1816/pull/27)**
+  - `Rithishwaran1816/Rithishwaran1816` · <sub>29 Dec 2026 · 09:39 UTC</sub>
 
 </details>
 
-<sub>Automatically refreshed from GitHub's public events feed · Last updated: 29 Dec 2026, 09:13 UTC · Public events only.</sub>
+<sub>Automatically refreshed from GitHub's public events feed · Last updated: 29 Dec 2026, 10:07 UTC · Public events only.</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 ### What I'm building around
