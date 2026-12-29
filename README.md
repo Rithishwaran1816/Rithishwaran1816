@@ -25,7 +25,7 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/main/assets/obsidian-k-identity-signature.svg?v=1" width="100%" alt="Animated personal identity mark with a prominent K monogram and Rithishwaran signature" />
+  <img src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/main/assets/obsidian-k-identity-signature.svg?v=2" width="100%" alt="Animated personal identity mark with a prominent K monogram and Rithishwaran signature" />
 </div>
 
 ---
