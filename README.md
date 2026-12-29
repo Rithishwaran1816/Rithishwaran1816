@@ -29,6 +29,23 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
 ---
 
+## Engineering journey
+
+<div align="center">
+  <img src="./assets/obsidian-engineering-journey.svg" width="100%" alt="Engineering journey roadmap from technical foundations through building projects and engineering practice to future exploration." />
+</div>
+
+This is a **phase-based snapshot**, not a dated chronology. Each stage reflects areas of learning, projects, or directions represented elsewhere in this profile.
+
+- **Foundations — Learn the building blocks:** Programming, web development, data workflows, and Linux fundamentals.
+- **Building — Turn ideas into working projects:** Local AI with Portable Offline AI, assistant development with J.A.R.V.I.S., computer-vision experiments, and 3D exploration.
+- **Engineering practice — Improve how software is built:** Version control, repository documentation, workflow reliability, and iterative refinement.
+- **Next — Deepen the systems:** Cloud engineering, agentic AI, local LLM systems, computer vision, and spatial computing.
+
+*The final stage represents areas of continued exploration, not completed milestones.*
+
+---
+
 ## Engineering console
 
 <div align="center">
