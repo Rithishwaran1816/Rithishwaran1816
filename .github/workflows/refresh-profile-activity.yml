@@ -16,8 +16,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-activity-timeline
-  cancel-in-progress: true
+  group: profile-repository-writes-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   refresh:
