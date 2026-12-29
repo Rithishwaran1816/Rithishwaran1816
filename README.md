@@ -76,7 +76,7 @@ This is a **phase-based snapshot**, not a dated chronology. Each stage reflects 
 ## Technology stack
 
 <div align="center">
-  <img src="./assets/burgundy-tech-stack.svg" width="100%" alt="Technology stack grouped into languages and web, AI and applications, data and services, and engineering workflow" />
+  <img src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/main/assets/burgundy-tech-stack.svg?v=2" width="100%" alt="Technology stack grouped into languages and web, AI and applications, data and services, and engineering workflow" />
 </div>
 
 **Quick text reference:** Python · JavaScript · TypeScript · Dart · Java · OpenCV · PyTorch · FastAPI · Flask · React · Next.js · Flutter · PostgreSQL · MongoDB · Supabase · Firebase · Docker · Linux · Git · GitHub
