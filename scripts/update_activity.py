@@ -13,7 +13,8 @@ START = "<!-- RECENT-ACTIVITY:START -->"
 END = "<!-- RECENT-ACTIVITY:END -->"
 API = f"https://api.github.com/users/{USERNAME}/events/public?per_page=30"
 
-def get_events():
+def api_get(path):
+    """Fetch one GitHub API resource using the workflow token when available."""
     headers = {
         "Accept": "application/vnd.github+json",
         "User-Agent": "profile-recent-activity",
@@ -22,9 +23,24 @@ def get_events():
     token = os.environ.get("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = f"Bearer {token}"
-    request = Request(API, headers=headers)
-    with urlopen(request, timeout=25) as response:
+    request = Request(f"https://api.github.com{path}", headers=headers)
+    with urlopen(request, timeout=20) as response:
         return json.loads(response.read().decode("utf-8"))
+
+def get_events():
+    return api_get(f"/users/{USERNAME}/events/public?per_page=30")
+
+def event_resource(repo, kind, number):
+    """Enrich compact event payloads with the canonical PR or issue title and URL."""
+    if not repo or not number:
+        return {}
+    try:
+        if kind == "PullRequestEvent":
+            return api_get(f"/repos/{repo}/pulls/{number}")
+        return api_get(f"/repos/{repo}/issues/{number}")
+    except Exception as error:
+        print(f"Could not enrich {kind} #{number} in {repo}: {error}")
+        return {}
 
 def describe(event):
     kind = event.get("type", "")
@@ -36,32 +52,48 @@ def describe(event):
 
     if kind == "PushEvent":
         commits = payload.get("commits") or []
-        count = payload.get("size", len(commits))
+        count = payload.get("size") or payload.get("distinct_size") or len(commits) or 1
         title = f"Pushed {count} commit{'s' if count != 1 else ''}"
         tag = "PUSH"
-        if commits:
-            sha = commits[-1].get("sha", "")[:7]
-            if sha and repo:
-                url = f"https://github.com/{repo}/commit/{sha}"
+        head = payload.get("head") or ""
+        sha = head[:7] if head else (commits[-1].get("sha", "")[:7] if commits else "")
+        if sha and repo:
+            url = f"https://github.com/{repo}/commit/{sha}"
     elif kind == "PullRequestEvent":
         pr = payload.get("pull_request") or {}
-        title = f"{payload.get('action', 'updated').capitalize()} PR #{pr.get('number', '')}: {pr.get('title', 'Untitled')}"
-        url = pr.get("html_url", url)
+        number = pr.get("number") or payload.get("number")
+        if not pr.get("title") or not pr.get("html_url"):
+            pr = {**event_resource(repo, kind, number), **pr}
+        action = payload.get("action", "updated").capitalize()
+        merged = bool((pr.get("merged") or (pr.get("merged_at"))) and action == "Closed")
+        verb = "Merged" if merged else action
+        title_text = pr.get("title") or f"Pull request #{number}"
+        title = f"{verb} PR #{number}: {title_text}"
+        url = pr.get("html_url") or (f"https://github.com/{repo}/pull/{number}" if repo and number else url)
         tag = "PULL REQUEST"
     elif kind == "IssuesEvent":
         issue = payload.get("issue") or {}
-        title = f"{payload.get('action', 'updated').capitalize()} issue #{issue.get('number', '')}: {issue.get('title', 'Untitled')}"
-        url = issue.get("html_url", url)
+        number = issue.get("number") or payload.get("number")
+        if not issue.get("title") or not issue.get("html_url"):
+            issue = {**event_resource(repo, kind, number), **issue}
+        title = f"{payload.get('action', 'updated').capitalize()} issue #{number}: {issue.get('title') or f'Issue #{number}'}"
+        url = issue.get("html_url") or (f"https://github.com/{repo}/issues/{number}" if repo and number else url)
         tag = "ISSUE"
     elif kind == "IssueCommentEvent":
         issue = payload.get("issue") or {}
-        title = f"Commented on #{issue.get('number', '')}: {issue.get('title', 'Untitled')}"
-        url = issue.get("html_url", url)
+        number = issue.get("number") or payload.get("issue", {}).get("number")
+        if not issue.get("title") or not issue.get("html_url"):
+            issue = {**event_resource(repo, "IssuesEvent", number), **issue}
+        title = f"Commented on #{number}: {issue.get('title') or f'Issue #{number}'}"
+        url = issue.get("html_url") or (f"https://github.com/{repo}/issues/{number}" if repo and number else url)
         tag = "COMMENT"
     elif kind == "PullRequestReviewEvent":
         pr = payload.get("pull_request") or {}
-        title = f"Reviewed PR #{pr.get('number', '')}: {pr.get('title', 'Untitled')}"
-        url = pr.get("html_url", url)
+        number = pr.get("number") or payload.get("number")
+        if not pr.get("title") or not pr.get("html_url"):
+            pr = {**event_resource(repo, "PullRequestEvent", number), **pr}
+        title = f"Reviewed PR #{number}: {pr.get('title') or f'Pull request #{number}'}"
+        url = pr.get("html_url") or (f"https://github.com/{repo}/pull/{number}" if repo and number else url)
         tag = "REVIEW"
     elif kind == "CreateEvent":
         ref_type = payload.get("ref_type", "repository")
