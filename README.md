@@ -72,12 +72,29 @@ This is a **phase-based snapshot**, not a dated chronology. Each stage reflects 
   <img src="./assets/burgundy-project-gallery.svg" width="100%" alt="Four featured engineering projects: Portable Offline AI, J.A.R.V.I.S., Hand-Tracking Magic Portal, and 3D Rendering Lab" />
 </div>
 
-| Featured project | What it explores | Stack / focus | Repository |
-|:--|:--|:--|:--|
-| **Portable Offline AI** | USB-oriented local LLM launcher for Windows and Linux | Python · Bash · llama.cpp · GGUF | [Explore](https://github.com/Rithishwaran1816/portable-offline-ai) |
-| **J.A.R.V.I.S.** | Flutter assistant with FastAPI backend and NVIDIA model API | Flutter · FastAPI · NVIDIA Nemotron | [Explore](https://github.com/Rithishwaran1816/Ai-Assistant) |
-| **Hand-Tracking Magic Portal** | Real-time hand tracking, gesture controls, and visual effects | Python · OpenCV · MediaPipe | [Explore](https://github.com/Rithishwaran1816/Computer-vision) |
-| **3D Rendering Lab** | 3D visualization and spatial reconstruction experiments | 3D · Visualization · Experiments | [Explore](https://github.com/Rithishwaran1816/3d-rendering) |
+### Portable Offline AI
+A USB-oriented local LLM launcher for Windows and Linux.
+
+**Stack:** Python · Bash · llama.cpp · GGUF  
+**Repository:** [Explore Portable Offline AI](https://github.com/Rithishwaran1816/portable-offline-ai)
+
+### J.A.R.V.I.S.
+A Flutter assistant with a FastAPI backend and NVIDIA model API.
+
+**Stack:** Flutter · FastAPI · NVIDIA Nemotron  
+**Repository:** [Explore J.A.R.V.I.S.](https://github.com/Rithishwaran1816/Ai-Assistant)
+
+### Hand-Tracking Magic Portal
+Real-time hand tracking, gesture controls, and visual effects.
+
+**Stack:** Python · OpenCV · MediaPipe  
+**Repository:** [Explore Computer Vision](https://github.com/Rithishwaran1816/Computer-vision)
+
+### 3D Rendering Lab
+3D visualization and spatial reconstruction experiments.
+
+**Stack:** 3D · Visualization · Experiments  
+**Repository:** [Explore 3D Rendering Lab](https://github.com/Rithishwaran1816/3d-rendering)
 
 *These are selected repositories and experiments, not a claim that every project is production-ready.*
 
