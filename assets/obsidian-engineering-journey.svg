@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="0 0 1100 510" role="img" aria-labelledby="title desc">
+<title id="title">Engineering journey roadmap</title>
+<desc id="desc">A four-stage, undated roadmap: Foundations, Building, Engineering Practice, and Next. It presents learning areas, selected projects, software engineering habits, and future exploration.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111015"/><stop offset="1" stop-color="#281923"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#9C754C"/><stop offset=".5" stop-color="#E4C995"/><stop offset="1" stop-color="#A77A4D"/></linearGradient>
+ <linearGradient id="path" x1="0" x2="1"><stop stop-color="#8B4058"/><stop offset=".55" stop-color="#D8B77E"/><stop offset="1" stop-color="#B45C76"/></linearGradient>
+ <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity=".3"/></filter>
+ <style>
+ .eyebrow{font:700 11px 'DejaVu Sans',Arial,sans-serif;letter-spacing:2px;fill:#D8B77E}
+ .heading{font:700 31px Georgia,serif;fill:#FFF6EF}
+ .intro{font:13px 'DejaVu Sans',Arial,sans-serif;fill:#CBBCC1}
+ .step{font:700 10px 'DejaVu Sans',Arial,sans-serif;letter-spacing:1.7px;fill:#D8B77E}
+ .name{font:700 19px 'DejaVu Sans',Arial,sans-serif;fill:#FFF6EF}
+ .body{font:12px 'DejaVu Sans',Arial,sans-serif;fill:#D4C5CA}
+ .small{font:10px 'DejaVu Sans',Arial,sans-serif;fill:#BDA9B0}
+ .card{fill:#211A21;stroke:#684052;stroke-width:1.1}
+ .line{stroke:#765064;stroke-width:2;fill:none}
+ </style>
+</defs>
+<rect x="1" y="1" width="1098" height="508" rx="22" fill="url(#bg)" stroke="#684052"/>
+<path d="M28 30H1072" stroke="url(#gold)" stroke-width="2"/>
+<text x="42" y="68" class="eyebrow">ENGINEERING JOURNEY / CONTINUOUS DEVELOPMENT</text>
+<text x="42" y="111" class="heading">Learn. Build. Refine. Explore.</text>
+<text x="42" y="139" class="intro">An evolving roadmap of skills, practical projects and the systems I want to understand next.</text>
+<path d="M115 205H985" stroke="#3E2A36" stroke-width="8" stroke-linecap="round"/>
+<path d="M115 205H985" stroke="url(#path)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="12 10">
+ <animate attributeName="stroke-dashoffset" values="0;-88" dur="7s" repeatCount="indefinite"/>
+</path>
+<g>
+ <circle cx="115" cy="205" r="13" fill="#2B1D27" stroke="#D8B77E" stroke-width="2"/>
+ <circle cx="115" cy="205" r="4" fill="#D8B77E"><animate attributeName="r" values="3;5;3" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="405" cy="205" r="13" fill="#2B1D27" stroke="#B45C76" stroke-width="2"/>
+ <circle cx="405" cy="205" r="4" fill="#B45C76"><animate attributeName="r" values="3;5;3" dur="3.4s" repeatCount="indefinite"/></circle>
+ <circle cx="695" cy="205" r="13" fill="#2B1D27" stroke="#D8B77E" stroke-width="2"/>
+ <circle cx="695" cy="205" r="4" fill="#D8B77E"><animate attributeName="r" values="3;5;3" dur="3.2s" repeatCount="indefinite"/></circle>
+ <circle cx="985" cy="205" r="13" fill="#2B1D27" stroke="#B45C76" stroke-width="2"/>
+ <circle cx="985" cy="205" r="4" fill="#B45C76"><animate attributeName="r" values="3;5;3" dur="3.6s" repeatCount="indefinite"/></circle>
+</g>
+<g filter="url(#shadow)">
+ <rect x="35" y="244" width="250" height="190" rx="13" class="card"/>
+ <rect x="35" y="244" width="250" height="4" rx="2" fill="#D8B77E"/>
+ <text x="55" y="279" class="step">01 / THE BASE</text>
+ <text x="55" y="313" class="name">Foundations</text>
+ <text x="55" y="345" class="body">Programming &amp; problem solving</text>
+ <text x="55" y="367" class="body">Web and application basics</text>
+ <text x="55" y="389" class="body">Data workflows and Linux</text>
+ <text x="55" y="414" class="small">LEARN THE BUILDING BLOCKS</text>
+
+ <rect x="325" y="244" width="250" height="190" rx="13" class="card"/>
+ <rect x="325" y="244" width="250" height="4" rx="2" fill="#A34C67"/>
+ <text x="345" y="279" class="step">02 / PRACTICAL WORK</text>
+ <text x="345" y="313" class="name">Building</text>
+ <text x="345" y="345" class="body">Portable Offline AI</text>
+ <text x="345" y="367" class="body">J.A.R.V.I.S. assistant</text>
+ <text x="345" y="389" class="body">Vision &amp; 3D experiments</text>
+ <text x="345" y="414" class="small">TURN IDEAS INTO PROJECTS</text>
+
+ <rect x="615" y="244" width="250" height="190" rx="13" class="card"/>
+ <rect x="615" y="244" width="250" height="4" rx="2" fill="#D8B77E"/>
+ <text x="635" y="279" class="step">03 / BETTER DELIVERY</text>
+ <text x="635" y="313" class="name">Engineering practice</text>
+ <text x="635" y="345" class="body">Git and version control</text>
+ <text x="635" y="367" class="body">Docs and workflow reliability</text>
+ <text x="635" y="389" class="body">Test, iterate, improve</text>
+ <text x="635" y="414" class="small">MAKE SOFTWARE MORE ROBUST</text>
+
+ <rect x="905" y="244" width="160" height="190" rx="13" class="card"/>
+ <rect x="905" y="244" width="160" height="4" rx="2" fill="#B45C76"/>
+ <text x="925" y="279" class="step">04 / AHEAD</text>
+ <text x="925" y="313" class="name">Next</text>
+ <text x="925" y="345" class="body">Cloud</text>
+ <text x="925" y="367" class="body">Agentic AI</text>
+ <text x="925" y="389" class="body">Spatial computing</text>
+ <text x="925" y="414" class="small">KEEP EXPLORING</text>
+</g>
+<text x="42" y="476" class="small">PHASE-BASED ROADMAP · NO DATES OR COMPLETION CLAIMS</text>
+<text x="1058" y="476" text-anchor="end" class="small">OBSIDIAN / BURGUNDY / IVORY / GOLD</text>
+</svg>
