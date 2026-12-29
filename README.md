@@ -64,6 +64,10 @@ As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**,
 
 **Quick text reference:** Python · JavaScript · TypeScript · Dart · Java · OpenCV · PyTorch · FastAPI · Flask · React · Next.js · Flutter · PostgreSQL · MongoDB · Supabase · Firebase · Docker · Linux · Git · GitHub
 
+**Currently exploring:** Cloud engineering · Agentic AI · Local LLM systems · Computer vision · Spatial computing
+
+*The groups above represent tools and technologies I work with or explore; they are not proficiency ratings or certifications.*
+
 ---
 
 ## GitHub activity & engineering focus
