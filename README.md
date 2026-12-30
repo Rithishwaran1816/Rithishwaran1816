@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/burgundy-ivory-header.svg?v=6" width="100%" alt="Rithishwaran K — Burgundy and antique-gold animated architectural cube banner" />
+  <img src="./assets/transforming-geometry.gif?v=1" width="100%" alt="Rithishwaran K — Burgundy and antique-gold transforming architectural geometry animation" />
 
   <br />
 
