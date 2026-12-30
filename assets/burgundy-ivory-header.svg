@@ -43,8 +43,7 @@
   </g>
 
   <!-- Main 3D architectural cube -->
-  <g transform="translate(980 190)" filter="url(#shadow)">
-    <circle r="137" fill="#140F14" fill-opacity=".2" stroke="#B18A58" stroke-opacity=".22" stroke-width="1" stroke-dasharray="2 10"/>
+  <g transform="translate(980 190) scale(1.12)" filter="url(#shadow)">
     <g opacity=".9">
       <path d="M0-91L79-45V45L0 91L-79 45V-45Z M0-91V0 M79-45L0 0L-79-45 M0 0V91 M0 0L79 45" fill="none" stroke="url(#gold)" stroke-width="2.1" stroke-linejoin="round"/>
       <path d="M0-91L79-45L0 0L-79-45Z" fill="#D8B77E" fill-opacity=".045" stroke="#E0C18A" stroke-opacity=".75"/>
@@ -76,23 +75,12 @@
       </path>
     </g>
 
-    <!-- Corner nodes and moving signal points -->
+    <!-- Precision corner nodes -->
     <g fill="#E8C995">
       <circle cx="0" cy="-119" r="3.2"/><circle cx="103" cy="-60" r="3"/><circle cx="103" cy="60" r="3"/>
       <circle cx="0" cy="119" r="3.2"/><circle cx="-103" cy="60" r="3"/><circle cx="-103" cy="-60" r="3"/>
       <circle cx="0" cy="-119" r="4" opacity=".55"><animate attributeName="r" values="3;6;3" dur="4s" repeatCount="indefinite"/></circle>
     </g>
-    <circle cx="0" cy="-119" r="4" fill="#F0D9A8">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="11s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values=".35;1;.35" dur="2.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="103" cy="0" r="3.5" fill="#B45C76">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="132" fill="none" stroke="#D8B77E" stroke-opacity="0" stroke-width="1.5">
-      <animate attributeName="stroke-opacity" values="0;.45;0" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="122;140;122" dur="5s" repeatCount="indefinite"/>
-    </circle>
   </g>
 
   <path d="M64 62H96M64 62V94M1136 62H1104M1136 62V94M64 328H96M64 328V296M1136 328H1104M1136 328V296" stroke="url(#gold)" stroke-width="2" fill="none"/>
