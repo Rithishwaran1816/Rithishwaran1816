@@ -104,6 +104,20 @@ Real-time hand tracking, gesture controls, and visual effects.
 
 ---
 
+## Current engineering focus
+
+<div align="center">
+  <img src="./assets/sentinel-x-focus.svg" width="100%" alt="SENTINEL X current engineering focus: cybersecurity intelligence and digital forensics, in the product definition stage." />
+</div>
+
+**SENTINEL X** is the current focus: a unified cybersecurity intelligence and digital forensics ecosystem.
+
+**Current stage:** Product definition — shaping the product requirements, user roles, core workflows, security boundaries, and measurable acceptance criteria before implementation.
+
+The goal is to build a genuinely useful, testable application and document the engineering decisions along the way. This is an active development direction, not a claim of a completed or production-deployed platform.
+
+---
+
 ## Technology stack
 
 <div align="center">
