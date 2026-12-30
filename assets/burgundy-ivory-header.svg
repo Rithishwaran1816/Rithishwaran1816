@@ -1,53 +1,106 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="t d">
-<title id="t">Rithishwaran K — Animated Obsidian engineering portfolio</title><desc id="d">Obsidian burgundy and antique gold hero with animated scan light, drifting particles, orbiting rings, moving network signals and a soft breathing glow.</desc>
+<title id="t">Rithishwaran K — Architectural cube engineering banner</title>
+<desc id="d">Burgundy and antique-gold engineering banner with a continuously rotating, layered geometric cube, precision corner nodes and a faceted central core.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101014"><animate attributeName="stop-color" values="#101014;#191219;#101014" dur="16s" repeatCount="indefinite"/></stop><stop offset=".52" stop-color="#21151D"/><stop offset="1" stop-color="#351B29"/></linearGradient>
- <linearGradient id="wine"><stop stop-color="#4A1F30"/><stop offset=".52" stop-color="#8B3B56"/><stop offset="1" stop-color="#B45C76"/></linearGradient>
- <linearGradient id="gold"><stop stop-color="#80603D"/><stop offset=".48" stop-color="#E0C18A"/><stop offset="1" stop-color="#A77B4C"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#9B405D" stop-opacity=".36"/><stop offset="1" stop-color="#9B405D" stop-opacity="0"/></radialGradient>
- <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D8B77E" stop-opacity="0"/><stop offset=".5" stop-color="#D8B77E" stop-opacity=".22"/><stop offset="1" stop-color="#D8B77E" stop-opacity="0"/></linearGradient>
- <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#F7F0EA" stroke-opacity=".045"/></pattern>
- <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".38"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <clipPath id="clip"><rect width="1200" height="390" rx="22"/></clipPath>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#101014"><animate attributeName="stop-color" values="#101014;#191219;#101014" dur="16s" repeatCount="indefinite"/></stop>
+    <stop offset=".52" stop-color="#21151D"/><stop offset="1" stop-color="#351B29"/>
+  </linearGradient>
+  <linearGradient id="wine"><stop stop-color="#4A1F30"/><stop offset=".52" stop-color="#8B3B56"/><stop offset="1" stop-color="#B45C76"/></linearGradient>
+  <linearGradient id="gold"><stop stop-color="#80603D"/><stop offset=".48" stop-color="#E0C18A"/><stop offset="1" stop-color="#A77B4C"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#9B405D" stop-opacity=".36"/><stop offset="1" stop-color="#9B405D" stop-opacity="0"/></radialGradient>
+  <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D8B77E" stop-opacity="0"/><stop offset=".5" stop-color="#D8B77E" stop-opacity=".22"/><stop offset="1" stop-color="#D8B77E" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#F7F0EA" stroke-opacity=".045"/></pattern>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".38"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="1200" height="390" rx="22"/></clipPath>
 </defs>
 <g clip-path="url(#clip)">
- <rect width="1200" height="390" fill="url(#bg)"/><rect width="1200" height="390" fill="url(#grid)"/>
- <ellipse cx="1000" cy="185" rx="310" ry="250" fill="url(#glow)"><animate attributeName="opacity" values=".55;1;.55" dur="9s" repeatCount="indefinite"/></ellipse>
- <rect x="-360" y="0" width="260" height="390" fill="url(#scan)" opacity=".8"><animate attributeName="x" values="-360;1320;-360" dur="13s" repeatCount="indefinite"/></rect>
- <path d="M0 0H1200V9H0Z" fill="url(#wine)"/><path d="M0 381H1200" stroke="url(#gold)" stroke-width="2" opacity=".8"/>
- <path d="M0 330L410 390H0Z" fill="#762F46" opacity=".13"/><path d="M760 0L1200 0V390H1080C950 300 890 190 760 0Z" fill="#FFFFFF" opacity=".025"/>
- <g fill="#D4AD7A">
-  <circle cx="760" cy="70" r="3"><animate attributeName="opacity" values=".25;1;.25" dur="3.4s" repeatCount="indefinite"/></circle>
-  <circle cx="870" cy="110" r="3"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
-  <circle cx="975" cy="58" r="3"><animate attributeName="r" values="2;4;2" dur="3s" repeatCount="indefinite"/></circle>
-  <circle cx="1080" cy="115" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="4.5s" repeatCount="indefinite"/></circle>
-  <circle cx="1160" cy="72" r="3"><animate attributeName="r" values="2;4;2" dur="3.8s" repeatCount="indefinite"/></circle>
- </g>
- <g fill="#E6B6C5" opacity=".65">
-  <circle cx="815" cy="315" r="2"><animate attributeName="cy" values="315;270;315" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.8;.15" dur="8s" repeatCount="indefinite"/></circle>
-  <circle cx="1130" cy="285" r="2"><animate attributeName="cy" values="285;235;285" dur="7s" repeatCount="indefinite"/></circle>
-  <circle cx="735" cy="250" r="2"><animate attributeName="cy" values="250;210;250" dur="9s" repeatCount="indefinite"/></circle>
-  <circle cx="1040" cy="45" r="2"><animate attributeName="cy" values="45;78;45" dur="6s" repeatCount="indefinite"/></circle>
- </g>
- <g opacity=".24" stroke="#D7B985" fill="none"><path d="M760 70L870 110L975 58L1080 115L1160 72M740 180L850 220L960 160L1070 220L1170 175M790 300L885 255L985 305L1085 255L1170 315"/><path d="M870 110L850 220L885 255M975 58L960 160L985 305M1080 115L1070 220L1085 255"/></g>
- <g transform="translate(980 190)" filter="url(#shadow)">
-  <circle r="126" fill="#140F14" fill-opacity=".32" stroke="#B18A58" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 9"/>
-  <circle r="110" fill="none" stroke="#B45C76" stroke-opacity=".5" stroke-dasharray="1 11"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="70s" repeatCount="indefinite"/></circle>
-  <circle r="94" fill="none" stroke="#E5D2BD" stroke-opacity=".25" stroke-width="1.2"/>
-  <circle r="70" fill="none" stroke="url(#gold)" stroke-width="2" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></circle>
-  <circle r="58" fill="none" stroke="#B45C76" stroke-opacity=".65" stroke-dasharray="1 7"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="17s" repeatCount="indefinite"/></circle>
-  <circle r="48" fill="#26151F" stroke="#A94E6A" stroke-width="2"><animate attributeName="stroke-width" values="1.5;3;1.5" dur="4s" repeatCount="indefinite"/></circle>
-  <path d="M0-31L27-15V15L0 31L-27 15V-15Z" fill="#3A1C2B" stroke="url(#gold)" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/></path>
-  <path d="M0-14L12-7V7L0 14L-12 7V-7Z" fill="#D6B77F"><animate attributeName="opacity" values=".65;1;.65" dur="3s" repeatCount="indefinite"/></path>
-  <circle r="5" cx="70" cy="0" fill="#E7C98F"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></circle>
-  <circle r="4" cx="94" cy="0" fill="#B45C76"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="34s" repeatCount="indefinite"/></circle>
-  <circle r="128" fill="none" stroke="#D8B77E" stroke-opacity=".0" stroke-width="2"><animate attributeName="stroke-opacity" values="0;.5;0" dur="5s" repeatCount="indefinite"/><animate attributeName="r" values="116;132;116" dur="5s" repeatCount="indefinite"/></circle>
- </g>
- <path d="M64 62H96M64 62V94M1136 62H1104M1136 62V94M64 328H96M64 328V296M1136 328H1104M1136 328V296" stroke="url(#gold)" stroke-width="2" fill="none"/>
- <text x="96" y="111" fill="#D9A9B7" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">ENGINEERING PORTFOLIO  /  2026</text>
- <text x="91" y="194" fill="#FFF8F1" font-family="Georgia, 'Times New Roman', serif" font-size="65" font-weight="700">RITHISHWARAN K</text>
- <path d="M96 216H535" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="440" stroke-dashoffset="440"><animate attributeName="stroke-dashoffset" values="440;0;0" keyTimes="0;.6;1" dur="7s" repeatCount="indefinite"/></path>
- <text x="96" y="260" fill="#E8B9C7" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600">Founder @ Zyphora Creations</text>
- <text x="96" y="296" fill="#E6DCE0" font-family="Inter, Arial, sans-serif" font-size="15" letter-spacing="1.1">AGENTIC AI  ·  FULL-STACK  ·  CLOUD &amp; INTELLIGENT PRODUCTS</text>
- <text x="96" y="337" fill="#D2B17D" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2.4">BUILDING USEFUL SYSTEMS WITH PURPOSE</text>
-</g></svg>
+  <rect width="1200" height="390" fill="url(#bg)"/><rect width="1200" height="390" fill="url(#grid)"/>
+  <ellipse cx="980" cy="190" rx="310" ry="250" fill="url(#glow)"><animate attributeName="opacity" values=".55;1;.55" dur="9s" repeatCount="indefinite"/></ellipse>
+  <rect x="-360" y="0" width="260" height="390" fill="url(#scan)" opacity=".8"><animate attributeName="x" values="-360;1320;-360" dur="13s" repeatCount="indefinite"/></rect>
+  <path d="M0 0H1200V9H0Z" fill="url(#wine)"/><path d="M0 381H1200" stroke="url(#gold)" stroke-width="2" opacity=".8"/>
+  <path d="M0 330L410 390H0Z" fill="#762F46" opacity=".13"/><path d="M760 0L1200 0V390H1080C950 300 890 190 760 0Z" fill="#FFFFFF" opacity=".025"/>
+
+  <!-- Ambient engineering signals -->
+  <g fill="#D4AD7A">
+    <circle cx="760" cy="70" r="3"><animate attributeName="opacity" values=".25;1;.25" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="870" cy="110" r="3"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="975" cy="58" r="3"><animate attributeName="r" values="2;4;2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="115" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1160" cy="72" r="3"><animate attributeName="r" values="2;4;2" dur="3.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#E6B6C5" opacity=".65">
+    <circle cx="815" cy="315" r="2"><animate attributeName="cy" values="315;270;315" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.8;.15" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="1130" cy="285" r="2"><animate attributeName="cy" values="285;235;285" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="735" cy="250" r="2"><animate attributeName="cy" values="250;210;250" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="1040" cy="45" r="2"><animate attributeName="cy" values="45;78;45" dur="6s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Cube construction: fine depth guides -->
+  <g stroke="#D7B985" stroke-opacity=".24" fill="none">
+    <path d="M790 82L866 124L866 257L790 299Z M866 124L1030 82L1107 124L1107 257L1030 299L866 257 M1030 82V215L1107 257 M790 82L954 40L1030 82"/>
+    <path d="M790 82L866 124L1030 82 M790 299L954 341L1107 257"/>
+  </g>
+
+  <!-- Main 3D architectural cube -->
+  <g transform="translate(980 190)" filter="url(#shadow)">
+    <circle r="137" fill="#140F14" fill-opacity=".2" stroke="#B18A58" stroke-opacity=".22" stroke-width="1" stroke-dasharray="2 10"/>
+    <g opacity=".9">
+      <path d="M0-91L79-45V45L0 91L-79 45V-45Z M0-91V0 M79-45L0 0L-79-45 M0 0V91 M0 0L79 45" fill="none" stroke="url(#gold)" stroke-width="2.1" stroke-linejoin="round"/>
+      <path d="M0-91L79-45L0 0L-79-45Z" fill="#D8B77E" fill-opacity=".045" stroke="#E0C18A" stroke-opacity=".75"/>
+      <path d="M-79-45L0 0V91L-79 45Z" fill="#9B405D" fill-opacity=".12" stroke="#B45C76" stroke-opacity=".8"/>
+      <path d="M0 0L79-45V45L0 91Z" fill="#D8B77E" fill-opacity=".055" stroke="#D8B77E" stroke-opacity=".8"/>
+    </g>
+
+    <!-- Outer frame rotates independently -->
+    <g fill="none" stroke="url(#gold)" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M0-119L103-60V60L0 119L-103 60V-60Z M0-119V0 M103-60L0 0L-103-60 M0 0V119 M0 0L103 60" opacity=".7">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="46s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Rotating inner cube, opposite direction -->
+    <g fill="none" stroke="#E8C995" stroke-width="1.35" stroke-dasharray="4 5" opacity=".85">
+      <path d="M0-62L54-31V31L0 62L-54 31V-31Z M0-62V0 M54-31L0 0L-54-31 M0 0V62 M0 0L54 31">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="25s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Central faceted core -->
+    <g>
+      <path d="M0-35L31-18V18L0 35L-31 18V-18Z" fill="#351B29" stroke="url(#gold)" stroke-width="2.4">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="19s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0-17L15-9V9L0 17L-15 9V-9Z" fill="#D8B77E" stroke="#F0D9A8" stroke-width="1">
+        <animate attributeName="opacity" values=".7;1;.7" dur="3.2s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Corner nodes and moving signal points -->
+    <g fill="#E8C995">
+      <circle cx="0" cy="-119" r="3.2"/><circle cx="103" cy="-60" r="3"/><circle cx="103" cy="60" r="3"/>
+      <circle cx="0" cy="119" r="3.2"/><circle cx="-103" cy="60" r="3"/><circle cx="-103" cy="-60" r="3"/>
+      <circle cx="0" cy="-119" r="4" opacity=".55"><animate attributeName="r" values="3;6;3" dur="4s" repeatCount="indefinite"/></circle>
+    </g>
+    <circle cx="0" cy="-119" r="4" fill="#F0D9A8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".35;1;.35" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="103" cy="0" r="3.5" fill="#B45C76">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="132" fill="none" stroke="#D8B77E" stroke-opacity="0" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0;.45;0" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="122;140;122" dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <path d="M64 62H96M64 62V94M1136 62H1104M1136 62V94M64 328H96M64 328V296M1136 328H1104M1136 328V296" stroke="url(#gold)" stroke-width="2" fill="none"/>
+  <text x="96" y="111" fill="#D9A9B7" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">ENGINEERING PORTFOLIO  /  2026</text>
+  <text x="91" y="194" fill="#FFF8F1" font-family="Georgia, 'Times New Roman', serif" font-size="65" font-weight="700">RITHISHWARAN K</text>
+  <path d="M96 216H535" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="440" stroke-dashoffset="440"><animate attributeName="stroke-dashoffset" values="440;0;0" keyTimes="0;.6;1" dur="7s" repeatCount="indefinite"/></path>
+  <text x="96" y="260" fill="#E8B9C7" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600">Founder @ Zyphora Creations</text>
+  <text x="96" y="296" fill="#E6DCE0" font-family="Inter, Arial, sans-serif" font-size="15" letter-spacing="1.1">AGENTIC AI  ·  FULL-STACK  ·  CLOUD &amp; INTELLIGENT PRODUCTS</text>
+  <text x="96" y="337" fill="#D2B17D" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2.4">BUILDING USEFUL SYSTEMS WITH PURPOSE</text>
+</g>
+</svg>
