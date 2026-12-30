@@ -21,65 +21,75 @@
   <path d="M0 0H1200V9H0Z" fill="url(#wine)"/><path d="M0 381H1200" stroke="url(#gold)" stroke-width="2" opacity=".8"/>
   <path d="M0 330L410 390H0Z" fill="#762F46" opacity=".13"/><path d="M760 0L1200 0V390H1080C950 300 890 190 760 0Z" fill="#FFFFFF" opacity=".025"/>
 
-  <!-- Ambient engineering signals -->
-  <g fill="#D4AD7A">
-    <circle cx="760" cy="70" r="3"><animate attributeName="opacity" values=".25;1;.25" dur="3.4s" repeatCount="indefinite"/></circle>
-    <circle cx="870" cy="110" r="3"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
-    <circle cx="975" cy="58" r="3"><animate attributeName="r" values="2;4;2" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="1080" cy="115" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="4.5s" repeatCount="indefinite"/></circle>
-    <circle cx="1160" cy="72" r="3"><animate attributeName="r" values="2;4;2" dur="3.8s" repeatCount="indefinite"/></circle>
-  </g>
-  <g fill="#E6B6C5" opacity=".65">
-    <circle cx="815" cy="315" r="2"><animate attributeName="cy" values="315;270;315" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.8;.15" dur="8s" repeatCount="indefinite"/></circle>
-    <circle cx="1130" cy="285" r="2"><animate attributeName="cy" values="285;235;285" dur="7s" repeatCount="indefinite"/></circle>
-    <circle cx="735" cy="250" r="2"><animate attributeName="cy" values="250;210;250" dur="9s" repeatCount="indefinite"/></circle>
-    <circle cx="1040" cy="45" r="2"><animate attributeName="cy" values="45;78;45" dur="6s" repeatCount="indefinite"/></circle>
-  </g>
-
-  <!-- Cube construction: fine depth guides -->
-  <g stroke="#D7B985" stroke-opacity=".24" fill="none">
-    <path d="M790 82L866 124L866 257L790 299Z M866 124L1030 82L1107 124L1107 257L1030 299L866 257 M1030 82V215L1107 257 M790 82L954 40L1030 82"/>
-    <path d="M790 82L866 124L1030 82 M790 299L954 341L1107 257"/>
-  </g>
-
-  <!-- Main 3D architectural cube -->
-  <g transform="translate(980 190) scale(1.12)" filter="url(#shadow)">
-    <g opacity=".9">
-      <path d="M0-91L79-45V45L0 91L-79 45V-45Z M0-91V0 M79-45L0 0L-79-45 M0 0V91 M0 0L79 45" fill="none" stroke="url(#gold)" stroke-width="2.1" stroke-linejoin="round"/>
-      <path d="M0-91L79-45L0 0L-79-45Z" fill="#D8B77E" fill-opacity=".045" stroke="#E0C18A" stroke-opacity=".75"/>
-      <path d="M-79-45L0 0V91L-79 45Z" fill="#9B405D" fill-opacity=".12" stroke="#B45C76" stroke-opacity=".8"/>
-      <path d="M0 0L79-45V45L0 91Z" fill="#D8B77E" fill-opacity=".055" stroke="#D8B77E" stroke-opacity=".8"/>
+  <!-- Transforming geometry: a precision line sculpture unfolding from a central axis -->
+  <g transform="translate(980 190)">
+    <!-- Faint construction guides, deliberately not circular -->
+    <g fill="none" stroke="#D8B77E" stroke-width="1" opacity=".22">
+      <path d="M-190 0H190 M0-150V150 M-150-90L150 90 M-150 90L150-90" stroke-dasharray="2 9"/>
+      <path d="M-176-112L-118-112L-118-54 M176 112L118 112L118 54"/>
     </g>
 
-    <!-- Outer frame rotates independently -->
-    <g fill="none" stroke="url(#gold)" stroke-width="1.7" stroke-linejoin="round">
-      <path d="M0-119L103-60V60L0 119L-103 60V-60Z M0-119V0 M103-60L0 0L-103-60 M0 0V119 M0 0L103 60" opacity=".7">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="46s" repeatCount="indefinite"/>
+    <!-- The central folded form: six architectural planes open and close in sequence -->
+    <g fill="none" stroke="#D8B77E" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 0L0-72L62-108L124-72L124 0L62 36Z" opacity=".86" stroke-dasharray="440" stroke-dashoffset="440">
+        <animate attributeName="stroke-dashoffset" values="440;0;0;440" keyTimes="0;.22;.78;1" dur="12s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0L-62-36L-62-108L0-144L62-108" opacity=".75" stroke-dasharray="360" stroke-dashoffset="360">
+        <animate attributeName="stroke-dashoffset" values="360;0;0;360" keyTimes="0;.25;.75;1" dur="12s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0L-62 36L-124 0L-124-72L-62-108" opacity=".72" stroke-dasharray="360" stroke-dashoffset="360">
+        <animate attributeName="stroke-dashoffset" values="360;0;0;360" keyTimes="0;.3;.7;1" dur="12s" repeatCount="indefinite"/>
       </path>
     </g>
 
-    <!-- Rotating inner cube, opposite direction -->
-    <g fill="none" stroke="#E8C995" stroke-width="1.35" stroke-dasharray="4 5" opacity=".85">
-      <path d="M0-62L54-31V31L0 62L-54 31V-31Z M0-62V0 M54-31L0 0L-54-31 M0 0V62 M0 0L54 31">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="25s" repeatCount="indefinite"/>
+    <!-- Left plane folds outward, then returns -->
+    <g transform="translate(-4 0)">
+      <path d="M0 0L-72-42L-144 0L-144 84L-72 126L0 84Z" fill="#8B3B56" fill-opacity=".075" stroke="#B98568" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="520" stroke-dashoffset="520">
+        <animate attributeName="stroke-dashoffset" values="520;0;0;520" keyTimes="0;.2;.8;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;-18 0;-18 0;0 0" keyTimes="0;.25;.75;1" dur="12s" repeatCount="indefinite"/>
       </path>
+      <path d="M-72-42V42L0 84M-144 0L-72 42L0 0" stroke="#D8B77E" stroke-opacity=".65" stroke-width="1.2" fill="none"/>
     </g>
 
-    <!-- Central faceted core -->
+    <!-- Right plane unfolds in a counter motion -->
     <g>
-      <path d="M0-35L31-18V18L0 35L-31 18V-18Z" fill="#351B29" stroke="url(#gold)" stroke-width="2.4">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="19s" repeatCount="indefinite"/>
+      <path d="M0 0L72-42L144 0L144 84L72 126L0 84Z" fill="#D8B77E" fill-opacity=".045" stroke="#E0C18A" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="520" stroke-dashoffset="520">
+        <animate attributeName="stroke-dashoffset" values="520;0;0;520" keyTimes="0;.28;.72;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;18 0;18 0;0 0" keyTimes="0;.25;.75;1" dur="12s" repeatCount="indefinite"/>
       </path>
-      <path d="M0-17L15-9V9L0 17L-15 9V-9Z" fill="#D8B77E" stroke="#F0D9A8" stroke-width="1">
-        <animate attributeName="opacity" values=".7;1;.7" dur="3.2s" repeatCount="indefinite"/>
+      <path d="M72-42V42L0 84M144 0L72 42L0 0" stroke="#D8B77E" stroke-opacity=".7" stroke-width="1.2" fill="none"/>
+    </g>
+
+    <!-- Upper and lower folded facets -->
+    <g fill="none" stroke="#E8C995" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M0 0L-72-42L0-84L72-42Z" stroke-dasharray="300" stroke-dashoffset="300">
+        <animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;.32;.68;1" dur="12s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0L-72 42L0 84L72 42Z" stroke-dasharray="300" stroke-dashoffset="300">
+        <animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;.38;.62;1" dur="12s" repeatCount="indefinite"/>
       </path>
     </g>
 
-    <!-- Precision corner nodes -->
+    <!-- Independent thin construction rails slide through the form -->
+    <g fill="none" stroke="#A77B4C" stroke-width="1.1" opacity=".72">
+      <path d="M-164-126L-92-84L-92 84L-164 126">
+        <animateTransform attributeName="transform" type="translate" values="0 0;16 0;0 0" dur="9s" repeatCount="indefinite"/>
+      </path>
+      <path d="M164-126L92-84L92 84L164 126">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-16 0;0 0" dur="9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Small solid center pin: the visual anchor, not a glowing orb -->
+    <path d="M0-17L15-8.5V8.5L0 17L-15 8.5V-8.5Z" fill="#D8B77E" fill-opacity=".95" stroke="#F0D9A8" stroke-width="1.4">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="60" dur="12s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Tiny endpoint markers -->
     <g fill="#E8C995">
-      <circle cx="0" cy="-119" r="3.2"/><circle cx="103" cy="-60" r="3"/><circle cx="103" cy="60" r="3"/>
-      <circle cx="0" cy="119" r="3.2"/><circle cx="-103" cy="60" r="3"/><circle cx="-103" cy="-60" r="3"/>
-      <circle cx="0" cy="-119" r="4" opacity=".55"><animate attributeName="r" values="3;6;3" dur="4s" repeatCount="indefinite"/></circle>
+      <path d="M-144 0l4 -4l4 4l-4 4Z"><animate attributeName="opacity" values=".3;1;.3" dur="3.8s" repeatCount="indefinite"/></path>
+      <path d="M144 84l4 -4l4 4l-4 4Z"><animate attributeName="opacity" values="1;.3;1" dur="4.2s" repeatCount="indefinite"/></path>
+      <path d="M0-144l4 -4l4 4l-4 4Z"><animate attributeName="opacity" values=".3;1;.3" dur="3.2s" repeatCount="indefinite"/></path>
     </g>
   </g>
 
