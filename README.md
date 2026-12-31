@@ -230,6 +230,9 @@ I aim to understand the problem first, build a working foundation, validate the 
 ## Connect
 
 <div align="center">
+  <img src="./assets/obsidian-connect-panel.svg" width="100%" alt="Animated Obsidian connection panel inviting collaboration on AI applications, developer tools and thoughtful software." />
+
+  <br /><br />
 
   **Ideas are easy. Building them is the interesting part.**
 
