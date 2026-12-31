@@ -84,7 +84,7 @@ A visual index of selected projects. Each cover has its own lightweight motion c
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Rithishwaran1816/portable-offline-ai">
-        <img src="./assets/project-portable-offline-ai.svg" width="100%" alt="Animated Portable Offline AI cover showing a USB drive and local inference signal" />
+        <img src="./assets/project-portable-offline-ai.gif" width="100%" alt="Animated Portable Offline AI cover showing a USB drive and local inference signal" />
       </a>
       <h3>01 / Portable Offline AI</h3>
       A USB-oriented local LLM launcher for Windows and Linux. Keeps the model runtime and materials portable, with local inference powered by llama.cpp.
@@ -95,7 +95,7 @@ A visual index of selected projects. Each cover has its own lightweight motion c
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Rithishwaran1816/Ai-Assistant">
-        <img src="./assets/project-jarvis.svg" width="100%" alt="Animated J.A.R.V.I.S. cover with an orbital AI signal" />
+        <img src="./assets/project-jarvis.gif" width="100%" alt="Animated J.A.R.V.I.S. cover with an orbital AI signal" />
       </a>
       <h3>02 / J.A.R.V.I.S.</h3>
       A Flutter mobile assistant connected to a FastAPI backend and NVIDIA Nemotron model API, with voice-oriented assistant features.
@@ -108,7 +108,7 @@ A visual index of selected projects. Each cover has its own lightweight motion c
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Rithishwaran1816/Computer-vision">
-        <img src="./assets/project-hand-tracking-portal.svg" width="100%" alt="Animated hand-tracking portal cover with a gesture silhouette and ripple rings" />
+        <img src="./assets/project-hand-tracking-portal.gif" width="100%" alt="Animated hand-tracking portal cover with a gesture silhouette and ripple rings" />
       </a>
       <h3>03 / Hand-Tracking Magic Portal</h3>
       A real-time computer-vision experiment using hand tracking, gesture controls and interactive visual effects.
@@ -119,7 +119,7 @@ A visual index of selected projects. Each cover has its own lightweight motion c
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Rithishwaran1816/3d-rendering">
-        <img src="./assets/project-3d-rendering.svg" width="100%" alt="Animated 3D Rendering Lab cover with a rotating wireframe geometry" />
+        <img src="./assets/project-3d-rendering.gif" width="100%" alt="Animated 3D Rendering Lab cover with a rotating wireframe geometry" />
       </a>
       <h3>04 / 3D Rendering Lab</h3>
       A collection of 3D visualization and spatial reconstruction experiments exploring geometry, rendering and reconstruction workflows.
