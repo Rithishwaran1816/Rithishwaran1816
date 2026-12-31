@@ -125,31 +125,44 @@ def render_frame(days, total, start, today, frame):
         fill=MUTED,
     )
 
-    # One isometric tower for each day in the rolling 91-day window.
+    # Build a 13 × 7 isometric district. Sort by depth so foreground
+    # buildings correctly overlap the streets and buildings behind them.
     cells = list(days[-91:])
     while len(cells) < 91:
         cells.insert(0, {"date": "", "count": 0})
     peak = max((item["count"] for item in cells), default=1) or 1
     tile_width, tile_height = 45, 22
     origin_x, origin_y = 480, 140
-
+    district = []
     for index, item in enumerate(cells):
         column, row = divmod(index, 7)
         center_x = origin_x + (column - row) * tile_width // 2
         center_y = origin_y + (column + row) * tile_height // 2
         count = item["count"]
         intensity = count / peak
-        building_height = 10 + int(intensity * 76) if count else 6
-        base_y = center_y + 85
+        # Non-zero days rise into towers; quiet days remain low-rise blocks.
+        building_height = 7 if count == 0 else 16 + int((intensity ** 0.72) * 112)
+        district.append({
+            "index": index, "depth": column + row, "x": center_x,
+            "y": center_y + 85, "count": count, "intensity": intensity,
+            "height": building_height,
+        })
 
+    # Draw the complete street grid first, then buildings back-to-front.
+    for cell in sorted(district, key=lambda item: item["depth"]):
+        cx, by = cell["x"], cell["y"]
         ground = [
-            (center_x, base_y),
-            (center_x + tile_width // 2, base_y + tile_height // 2),
-            (center_x, base_y + tile_height),
-            (center_x - tile_width // 2, base_y + tile_height // 2),
+            (cx, by),
+            (cx + tile_width // 2, by + tile_height // 2),
+            (cx, by + tile_height),
+            (cx - tile_width // 2, by + tile_height // 2),
         ]
-        draw.polygon(ground, fill=(89, 34, 51, 42), outline=(174, 116, 91, 65))
+        draw.polygon(ground, fill=(89, 34, 51, 55), outline=(174, 116, 91, 80))
 
+    for cell in sorted(district, key=lambda item: item["depth"]):
+        index, cx, by = cell["index"], cell["x"], cell["y"]
+        count, intensity, building_height = cell["count"], cell["intensity"], cell["height"]
+        top_y = by - building_height
         if count == 0:
             front, side, roof = (35, 25, 31), (25, 19, 25), (65, 38, 47)
         else:
@@ -157,51 +170,68 @@ def render_frame(days, total, start, today, frame):
             side = mix((34, 17, 27), (91, 43, 49), intensity)
             roof = mix((101, 43, 57), (218, 170, 99), intensity)
 
-        top = [
-            (center_x, base_y - building_height),
-            (center_x + tile_width // 2, base_y - building_height + tile_height // 2),
-            (center_x, base_y - building_height + tile_height),
-            (center_x - tile_width // 2, base_y - building_height + tile_height // 2),
-        ]
+        # Main tower: two visible elevations and a diamond-shaped roof.
         left = [
-            (center_x - tile_width // 2, base_y - building_height + tile_height // 2),
-            (center_x, base_y - building_height + tile_height),
-            (center_x, base_y + tile_height),
-            (center_x - tile_width // 2, base_y + tile_height // 2),
+            (cx - 22, top_y + 11), (cx, top_y + 22),
+            (cx, by + 22), (cx - 22, by + 11),
         ]
         right = [
-            (center_x + tile_width // 2, base_y - building_height + tile_height // 2),
-            (center_x, base_y - building_height + tile_height),
-            (center_x, base_y + tile_height),
-            (center_x + tile_width // 2, base_y + tile_height // 2),
+            (cx + 22, top_y + 11), (cx, top_y + 22),
+            (cx, by + 22), (cx + 22, by + 11),
         ]
-        draw.polygon(left, fill=side, outline=(178, 111, 92, 110))
-        draw.polygon(right, fill=front, outline=(210, 151, 102, 115))
-        draw.polygon(top, fill=roof, outline=(235, 192, 129, 155))
+        top = [
+            (cx, top_y), (cx + 22, top_y + 11),
+            (cx, top_y + 22), (cx - 22, top_y + 11),
+        ]
+        draw.polygon(left, fill=side, outline=(178, 111, 92, 145))
+        draw.polygon(right, fill=front, outline=(210, 151, 102, 155))
+        draw.polygon(top, fill=roof, outline=(235, 192, 129, 185))
 
-        # Window lights flicker independently, while height stays data-driven.
+        # Tall landmarks get a smaller stepped crown, creating a skyline
+        # silhouette instead of a field of identical flat-roof blocks.
+        if building_height >= 76:
+            crown_h = min(25, building_height // 4)
+            crown_top = top_y - crown_h
+            crown_left = [
+                (cx - 12, crown_top + 6), (cx, crown_top + 12),
+                (cx, top_y + 5), (cx - 12, top_y - 1),
+            ]
+            crown_right = [
+                (cx + 12, crown_top + 6), (cx, crown_top + 12),
+                (cx, top_y + 5), (cx + 12, top_y - 1),
+            ]
+            crown_roof = [
+                (cx, crown_top), (cx + 12, crown_top + 6),
+                (cx, crown_top + 12), (cx - 12, crown_top + 6),
+            ]
+            draw.polygon(crown_left, fill=mix(side, (25, 16, 25), 0.15), outline=(178, 111, 92, 160))
+            draw.polygon(crown_right, fill=mix(front, (102, 47, 55), 0.15), outline=(210, 151, 102, 170))
+            draw.polygon(crown_roof, fill=mix(roof, GOLD, 0.22), outline=(245, 207, 146, 200))
+
+        # Repeated window bays follow the perspective of both visible faces.
         if count:
-            window_rows = max(1, min(5, building_height // 13))
-            for window_row in range(window_rows):
-                window_y = base_y - building_height + tile_height // 2 + 8 + window_row * 11
-                if window_y < base_y + 3:
-                    for window_column in range(2):
-                        window_x = center_x - 10 + window_column * 8
-                        phase = (frame * 2 + index * 3 + window_row * 5 + window_column) % 13
-                        alpha = 105 if phase < 9 else 35
-                        draw.rectangle(
-                            (window_x, window_y, window_x + 3, window_y + 4),
-                            fill=(*GOLD, alpha),
-                        )
-                    draw.rectangle(
-                        (center_x + 5, window_y + 2, center_x + 13, window_y + 6),
-                        fill=(*IVORY, 65 + ((frame + index) % 5) * 18),
-                    )
+            rows = max(1, min(7, building_height // 15))
+            for window_row in range(rows):
+                fraction = (window_row + 1) / (rows + 1)
+                y_left = top_y + 22 + fraction * max(1, building_height - 11)
+                y_right = top_y + 22 + fraction * max(1, building_height - 11)
+                for window_col in range(2):
+                    phase = (frame * 2 + index * 3 + window_row * 5 + window_col) % 13
+                    alpha = 150 if phase < 9 else 45
+                    # Front elevation.
+                    wx = cx + 5 + window_col * 8 + int(fraction * 4)
+                    wy = int(y_right + window_col * 5)
+                    draw.rectangle((wx, wy, wx + 3, wy + 5), fill=(*GOLD, alpha))
+                    # Left elevation.
+                    lx = cx - 17 + window_col * 8
+                    ly = int(y_left + (1 - window_col) * 4)
+                    draw.rectangle((lx, ly, lx + 3, ly + 5), fill=(*IVORY, max(35, alpha - 35)))
 
+        # Landmark beacons and a subtle rooftop glow.
         if intensity > 0.58:
-            beacon_y = base_y - building_height - 5
-            draw.line((center_x, beacon_y + 5, center_x, beacon_y), fill=(*GOLD, 130), width=1)
-            draw.ellipse((center_x - 2, beacon_y - 2, center_x + 2, beacon_y + 2), fill=(*IVORY, 160))
+            beacon_y = top_y - (min(25, building_height // 4) if building_height >= 76 else 0) - 7
+            draw.line((cx, beacon_y + 7, cx, beacon_y), fill=(*GOLD, 155), width=1)
+            draw.ellipse((cx - 2, beacon_y - 2, cx + 2, beacon_y + 2), fill=(*IVORY, 190))
 
     # A soft scan beam travels across the district during each loop.
     scan_x = 170 + (frame / (FRAMES - 1)) * 620
