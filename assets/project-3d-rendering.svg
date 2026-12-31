@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="t d">
+<title id="t">3D Rendering Lab — animated project cover</title><desc id="d">Spatial reconstruction, 3D visualization and rendering experiments.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111015"/><stop offset="1" stop-color="#2B1922"/></linearGradient>
+ <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#9C754C"/><stop offset=".5" stop-color="#F0D6A0"/><stop offset="1" stop-color="#D8B77E"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#D8B77E" stop-opacity=".24"/><stop offset="1" stop-color="#D8B77E" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+ <style>
+ .k{font:700 12px 'DejaVu Sans',Arial,sans-serif;letter-spacing:3px;fill:#D9B77E}
+ .h{font:700 34px Georgia,serif;fill:#FFF7F0}
+ .s{font:14px 'DejaVu Sans',Arial,sans-serif;fill:#CDBFC3}
+ .line{fill:none;stroke:#D8B77E;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+ .thin{fill:none;stroke:#D8B77E;stroke-opacity:.6;stroke-width:1.2}
+ </style>
+</defs>
+<rect width="900" height="390" rx="20" fill="url(#bg)"/><rect x="1" y="1" width="898" height="388" rx="19" fill="none" stroke="#694253"/>
+<circle cx="660" cy="190" r="180" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M32 34H868" stroke="url(#gold)" stroke-width="2"/>
+<text x="48" y="75" class="k">RITHISHWARAN K / PROJECT ARCHIVE</text>
+<text x="48" y="145" class="h">3D Rendering Lab</text>
+<text x="48" y="178" class="s">Spatial reconstruction, 3D visualization and rendering experiments.</text>
+<text x="48" y="345" class="k">OBSIDIAN / BURGUNDY / ANTIQUE GOLD</text>
+
+<g transform="translate(635 190)">
+ <g class="line">
+  <path d="M0 -105L91 -52V53L0 105L-91 53V-52Z"/>
+  <path d="M-91 -52L0 1L91 -52M0 1V105M0 -105V1"/>
+  <path d="M-91 53L0 1L91 53" opacity=".45"/>
+  <path d="M-91 -52L0 -105L91 -52L0 1Z" opacity=".5"/>
+ </g>
+ <g transform="rotate(0)"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+  <ellipse rx="132" ry="42" class="thin"/><ellipse rx="132" ry="42" class="thin" transform="rotate(60)"/><ellipse rx="132" ry="42" class="thin" transform="rotate(120)"/>
+  <circle cx="132" cy="0" r="5" fill="#D8B77E"/>
+ </g>
+</g>
+<path d="M48 205H350" stroke="#684052" stroke-width="1"/>
+<text x="48" y="236" style="font:11px 'DejaVu Sans',Arial,sans-serif;letter-spacing:2px;fill:#D7A6B5">SELECTED BUILD</text>
+</svg>
