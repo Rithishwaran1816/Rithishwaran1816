@@ -33,7 +33,7 @@ jobs:
 
       - name: Fetch contribution calendar and render animation
         env:
-          GITHUB_TOKEN: \${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
           GITHUB_USERNAME: Rithishwaran1816
         run: python scripts/generate_contribution_city.py
 
