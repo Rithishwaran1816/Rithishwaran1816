@@ -152,7 +152,7 @@ The goal is to build a genuinely useful, testable application and document the e
 ## Technology stack
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/main/assets/burgundy-tech-stack.svg?v=2" width="100%" alt="Technology stack grouped into languages and web, AI and applications, data and services, and engineering workflow" />
+  <img src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/main/assets/burgundy-tech-stack.svg?v=2" width="100%" alt="Technology ecosystem grouped into programming languages, AI and backend, web and mobile, data services, and systems workflow" />
 </div>
 
 **Quick text reference:** Python · JavaScript · TypeScript · Dart · Java · OpenCV · PyTorch · FastAPI · Flask · React · Next.js · Flutter · PostgreSQL · MongoDB · Supabase · Firebase · Docker · Linux · Git · GitHub
