@@ -1,38 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="t d">
-<title id="t">3D Rendering Lab — animated project cover</title><desc id="d">Spatial reconstruction, 3D visualization and rendering experiments.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+<title id="title">3D RENDERING LAB</title><desc id="desc">Spatial reconstruction, geometry and visualization.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111015"/><stop offset="1" stop-color="#2B1922"/></linearGradient>
- <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#9C754C"/><stop offset=".5" stop-color="#F0D6A0"/><stop offset="1" stop-color="#D8B77E"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#D8B77E" stop-opacity=".24"/><stop offset="1" stop-color="#D8B77E" stop-opacity="0"/></radialGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
- <style>
- .k{font:700 12px 'DejaVu Sans',Arial,sans-serif;letter-spacing:3px;fill:#D9B77E}
- .h{font:700 34px Georgia,serif;fill:#FFF7F0}
- .s{font:14px 'DejaVu Sans',Arial,sans-serif;fill:#CDBFC3}
- .line{fill:none;stroke:#D8B77E;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
- .thin{fill:none;stroke:#D8B77E;stroke-opacity:.6;stroke-width:1.2}
- </style>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#100E12"/><stop offset=".55" stop-color="#21151D"/><stop offset="1" stop-color="#351B29"/></linearGradient>
+ <linearGradient id="gold" x2="1"><stop stop-color="#9C754C"/><stop offset=".48" stop-color="#F1D9A7"/><stop offset="1" stop-color="#B88958"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#A64B69" stop-opacity=".28"/><stop offset="1" stop-color="#A64B69" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#F7F0EA" stroke-opacity=".045"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>.ey{font:700 13px 'DejaVu Sans',Arial;letter-spacing:4px;fill:#D8B77E}.hd{font:700 42px Georgia,serif;fill:#FFF7F0}.sub{font:15px 'DejaVu Sans',Arial;fill:#D2C3C8}.muted{font:11px 'DejaVu Sans',Arial;letter-spacing:2px;fill:#C99EAC}.st{fill:none;stroke:url(#gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style>
 </defs>
-<rect width="900" height="390" rx="20" fill="url(#bg)"/><rect x="1" y="1" width="898" height="388" rx="19" fill="none" stroke="#694253"/>
-<circle cx="660" cy="190" r="180" fill="url(#glow)" filter="url(#blur)"/>
-<path d="M32 34H868" stroke="url(#gold)" stroke-width="2"/>
-<text x="48" y="75" class="k">RITHISHWARAN K / PROJECT ARCHIVE</text>
-<text x="48" y="145" class="h">3D Rendering Lab</text>
-<text x="48" y="178" class="s">Spatial reconstruction, 3D visualization and rendering experiments.</text>
-<text x="48" y="345" class="k">OBSIDIAN / BURGUNDY / ANTIQUE GOLD</text>
-
-<g transform="translate(635 190)">
- <g class="line">
-  <path d="M0 -105L91 -52V53L0 105L-91 53V-52Z"/>
-  <path d="M-91 -52L0 1L91 -52M0 1V105M0 -105V1"/>
-  <path d="M-91 53L0 1L91 53" opacity=".45"/>
-  <path d="M-91 -52L0 -105L91 -52L0 1Z" opacity=".5"/>
- </g>
- <g transform="rotate(0)"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
-  <ellipse rx="132" ry="42" class="thin"/><ellipse rx="132" ry="42" class="thin" transform="rotate(60)"/><ellipse rx="132" ry="42" class="thin" transform="rotate(120)"/>
-  <circle cx="132" cy="0" r="5" fill="#D8B77E"/>
- </g>
+<rect width="960" height="480" rx="22" fill="url(#bg)"/><rect width="960" height="480" rx="22" fill="url(#grid)"/><rect x="1" y="1" width="958" height="478" rx="21" fill="none" stroke="#754356"/>
+<path d="M42 42H918" stroke="url(#gold)" stroke-width="2"/><text x="54" y="83" class="ey">RITHISHWARAN K / PROJECT ARCHIVE</text>
+<text x="54" y="165" class="hd">3D RENDERING LAB</text><text x="54" y="201" class="sub">Spatial reconstruction, geometry and visualization.</text>
+<path d="M54 235H390" stroke="#704154"/><text x="54" y="270" class="muted">SELECTED BUILD / MOTION STUDY</text>
+<text x="54" y="430" class="ey">OBSIDIAN · BURGUNDY · ANTIQUE GOLD</text>
+<circle cx="700" cy="245" r="190" fill="url(#halo)"/>
+<g transform="translate(700 245)">
+<g fill="none" stroke="url(#gold)" stroke-width="2" stroke-linejoin="round">
+<path d="M0 -120L104 -60V60L0 120L-104 60V-60Z"/><path d="M-104 -60L0 0L104 -60M0 0V120M0 -120V0"/>
+<path d="M-104 60L0 0L104 60" opacity=".45"/>
 </g>
-<path d="M48 205H350" stroke="#684052" stroke-width="1"/>
-<text x="48" y="236" style="font:11px 'DejaVu Sans',Arial,sans-serif;letter-spacing:2px;fill:#D7A6B5">SELECTED BUILD</text>
+<g fill="none" stroke="#B66B85" stroke-width="1.5" opacity=".7">
+<ellipse rx="155" ry="48"/><ellipse rx="155" ry="48" transform="rotate(60)"/><ellipse rx="155" ry="48" transform="rotate(120)"/>
+</g>
+<g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/><circle cx="155" r="6" fill="#F1D9A7" filter="url(#glow)"/><path d="M155 0H184" stroke="#D8B77E"/></g>
+<circle r="8" fill="#F1D9A7"><animate attributeName="r" values="5;10;5" dur="2.5s" repeatCount="indefinite"/></circle>
+</g>
 </svg>
