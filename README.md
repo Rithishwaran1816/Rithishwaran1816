@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/transforming-geometry.gif?v=1" width="100%" alt="Rithishwaran K — Burgundy and antique-gold transforming architectural geometry animation" />
+  <img src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/main/assets/transforming-geometry.gif" width="100%" alt="Rithishwaran K — Burgundy and antique-gold transforming architectural geometry animation" />
 
   <br />
 
@@ -18,7 +18,7 @@
   <a href="#about">01 · ABOUT</a> &nbsp; / &nbsp;
   <a href="#engineering-journey">02 · JOURNEY</a> &nbsp; / &nbsp;
   <a href="#engineering-console">03 · CONSOLE</a> &nbsp; / &nbsp;
-  <a href="#selected-projects">04 · PROJECTS</a> &nbsp; / &nbsp;
+  <a href="#project-gallery">04 · PROJECTS</a> &nbsp; / &nbsp;
   <a href="#technology-stack">05 · TOOLKIT</a> &nbsp; / &nbsp;
   <a href="#github-activity--engineering-focus">06 · ACTIVITY</a> &nbsp; / &nbsp;
   <a href="#connect">07 · CONNECT</a>
