@@ -171,11 +171,11 @@ The goal is to build a genuinely useful, testable application and document the e
   <sub>CODE / CONSISTENCY / CONTRIBUTION</sub>
   <br /><br />
   <a href="https://github.com/Rithishwaran1816">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Rithishwaran1816&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=100D11&title_color=D8B77E&text_color=F4EDE6&icon_color=C77C91&ring_color=D8B77E&rank_icon=github" alt="GitHub profile statistics for Rithishwaran" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=Rithishwaran1816&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=100D11&title_color=D8B77E&text_color=F4EDE6&icon_color=C77C91&ring_color=D8B77E&rank_icon=github" alt="GitHub profile statistics for Rithishwaran" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/Rithishwaran1816">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rithishwaran1816&layout=compact&langs_count=8&hide_border=true&bg_color=100D11&title_color=D8B77E&text_color=F4EDE6&icon_color=C77C91" alt="Most-used programming languages across Rithishwaran's public repositories" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rithishwaran1816&layout=compact&langs_count=8&hide_border=true&bg_color=100D11&title_color=D8B77E&text_color=F4EDE6&icon_color=C77C91" alt="Most-used programming languages across Rithishwaran's public repositories" />
   </a>
   <br /><br />
   <a href="https://github.com/Rithishwaran1816">
