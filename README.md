@@ -165,27 +165,6 @@ The goal is to build a genuinely useful, testable application and document the e
 
 ## GitHub activity & engineering focus
 
-### GitHub statistics
-
-<div align="center">
-  <sub>CODE / CONSISTENCY / CONTRIBUTION</sub>
-  <br /><br />
-  <a href="https://github.com/Rithishwaran1816">
-    <img height="180" src="https://github-stats-extended.vercel.app/api?username=Rithishwaran1816&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=100D11&title_color=D8B77E&text_color=F4EDE6&icon_color=C77C91&ring_color=D8B77E&rank_icon=github" alt="GitHub profile statistics for Rithishwaran" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Rithishwaran1816">
-    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rithishwaran1816&layout=compact&langs_count=8&hide_border=true&bg_color=100D11&title_color=D8B77E&text_color=F4EDE6&icon_color=C77C91" alt="Most-used programming languages across Rithishwaran's public repositories" />
-  </a>
-  <br /><br />
-  <a href="https://github.com/Rithishwaran1816">
-    <img width="72%" src="https://streak-stats.demolab.com?user=Rithishwaran1816&hide_border=true&background=100D11&ring=D8B77E&fire=C77C91&currStreakLabel=D8B77E&sideLabels=F4EDE6&currStreakNum=F4EDE6&sideNums=F4EDE6&dates=CDBFC3" alt="GitHub contribution streak statistics" />
-  </a>
-</div>
-
-<sub>Language distribution reflects code detected in repositories; it is not a proficiency rating. Statistics are supplied by external services and may occasionally be delayed or unavailable.</sub>
-
-
 <div align="center">
   <a href="https://github.com/Rithishwaran1816">
     <img src="./assets/obsidian-contribution-dashboard.svg" width="100%" alt="Obsidian engineering dashboard showing development focus and build workflow" />
