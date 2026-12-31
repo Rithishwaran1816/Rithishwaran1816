@@ -24,14 +24,97 @@
   <text x="50" y="98" fill="#a48f89" font-size="10" letter-spacing="1">YOUR PUBLIC GITHUB ACTIVITY · 91-DAY DISTRICT</text>
 </g>
 <g opacity=".95">
-  <use href="#tower" x="350" y="245"/><use href="#tower" x="394" y="223"/><use href="#tower" x="438" y="201"/><use href="#tower" x="482" y="179"/>
-  <use href="#tower" x="526" y="201"/><use href="#tower" x="570" y="223"/><use href="#tower" x="614" y="245"/>
-  <use href="#tower" x="372" y="267"/><use href="#tower" x="416" y="245"/><use href="#tower" x="460" y="223"/><use href="#tower" x="504" y="201"/>
-  <use href="#tower" x="548" y="223"/><use href="#tower" x="592" y="245"/><use href="#tower" x="636" y="267"/>
-  <use href="#tower" x="394" y="289"/><use href="#tower" x="438" y="267"/><use href="#tower" x="482" y="245"/><use href="#tower" x="526" y="223"/>
-  <use href="#tower" x="570" y="245"/><use href="#tower" x="614" y="267"/><use href="#tower" x="658" y="289"/>
-  <use href="#tower" x="416" y="311"/><use href="#tower" x="460" y="289"/><use href="#tower" x="504" y="267"/><use href="#tower" x="548" y="245"/>
-  <use href="#tower" x="592" y="267"/><use href="#tower" x="636" y="289"/><use href="#tower" x="680" y="311"/>
+  <use href="#tower" x="480" y="140"/>
+  <use href="#tower" x="458" y="151"/>
+  <use href="#tower" x="502" y="151"/>
+  <use href="#tower" x="436" y="162"/>
+  <use href="#tower" x="480" y="162"/>
+  <use href="#tower" x="524" y="162"/>
+  <use href="#tower" x="414" y="173"/>
+  <use href="#tower" x="458" y="173"/>
+  <use href="#tower" x="502" y="173"/>
+  <use href="#tower" x="546" y="173"/>
+  <use href="#tower" x="392" y="184"/>
+  <use href="#tower" x="436" y="184"/>
+  <use href="#tower" x="480" y="184"/>
+  <use href="#tower" x="524" y="184"/>
+  <use href="#tower" x="568" y="184"/>
+  <use href="#tower" x="370" y="195"/>
+  <use href="#tower" x="414" y="195"/>
+  <use href="#tower" x="458" y="195"/>
+  <use href="#tower" x="502" y="195"/>
+  <use href="#tower" x="546" y="195"/>
+  <use href="#tower" x="590" y="195"/>
+  <use href="#tower" x="348" y="206"/>
+  <use href="#tower" x="392" y="206"/>
+  <use href="#tower" x="436" y="206"/>
+  <use href="#tower" x="480" y="206"/>
+  <use href="#tower" x="524" y="206"/>
+  <use href="#tower" x="568" y="206"/>
+  <use href="#tower" x="612" y="206"/>
+  <use href="#tower" x="370" y="217"/>
+  <use href="#tower" x="414" y="217"/>
+  <use href="#tower" x="458" y="217"/>
+  <use href="#tower" x="502" y="217"/>
+  <use href="#tower" x="546" y="217"/>
+  <use href="#tower" x="590" y="217"/>
+  <use href="#tower" x="634" y="217"/>
+  <use href="#tower" x="392" y="228"/>
+  <use href="#tower" x="436" y="228"/>
+  <use href="#tower" x="480" y="228"/>
+  <use href="#tower" x="524" y="228"/>
+  <use href="#tower" x="568" y="228"/>
+  <use href="#tower" x="612" y="228"/>
+  <use href="#tower" x="656" y="228"/>
+  <use href="#tower" x="414" y="239"/>
+  <use href="#tower" x="458" y="239"/>
+  <use href="#tower" x="502" y="239"/>
+  <use href="#tower" x="546" y="239"/>
+  <use href="#tower" x="590" y="239"/>
+  <use href="#tower" x="634" y="239"/>
+  <use href="#tower" x="678" y="239"/>
+  <use href="#tower" x="436" y="250"/>
+  <use href="#tower" x="480" y="250"/>
+  <use href="#tower" x="524" y="250"/>
+  <use href="#tower" x="568" y="250"/>
+  <use href="#tower" x="612" y="250"/>
+  <use href="#tower" x="656" y="250"/>
+  <use href="#tower" x="700" y="250"/>
+  <use href="#tower" x="458" y="261"/>
+  <use href="#tower" x="502" y="261"/>
+  <use href="#tower" x="546" y="261"/>
+  <use href="#tower" x="590" y="261"/>
+  <use href="#tower" x="634" y="261"/>
+  <use href="#tower" x="678" y="261"/>
+  <use href="#tower" x="722" y="261"/>
+  <use href="#tower" x="480" y="272"/>
+  <use href="#tower" x="524" y="272"/>
+  <use href="#tower" x="568" y="272"/>
+  <use href="#tower" x="612" y="272"/>
+  <use href="#tower" x="656" y="272"/>
+  <use href="#tower" x="700" y="272"/>
+  <use href="#tower" x="744" y="272"/>
+  <use href="#tower" x="502" y="283"/>
+  <use href="#tower" x="546" y="283"/>
+  <use href="#tower" x="590" y="283"/>
+  <use href="#tower" x="634" y="283"/>
+  <use href="#tower" x="678" y="283"/>
+  <use href="#tower" x="722" y="283"/>
+  <use href="#tower" x="524" y="294"/>
+  <use href="#tower" x="568" y="294"/>
+  <use href="#tower" x="612" y="294"/>
+  <use href="#tower" x="656" y="294"/>
+  <use href="#tower" x="700" y="294"/>
+  <use href="#tower" x="546" y="305"/>
+  <use href="#tower" x="590" y="305"/>
+  <use href="#tower" x="634" y="305"/>
+  <use href="#tower" x="678" y="305"/>
+  <use href="#tower" x="568" y="316"/>
+  <use href="#tower" x="612" y="316"/>
+  <use href="#tower" x="656" y="316"/>
+  <use href="#tower" x="590" y="327"/>
+  <use href="#tower" x="634" y="327"/>
+  <use href="#tower" x="612" y="338"/>
 </g>
 <path d="M48 423H912" stroke="#ad705e" stroke-opacity=".5"/>
 <g font-family="DejaVu Sans,Arial,sans-serif" font-size="9" font-weight="700">
