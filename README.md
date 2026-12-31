@@ -167,13 +167,18 @@ The goal is to build a genuinely useful, testable application and document the e
 
 <div align="center">
   <a href="https://github.com/Rithishwaran1816">
-    <img src="./assets/obsidian-contribution-dashboard.svg" width="100%" alt="Obsidian engineering dashboard showing development focus and build workflow" />
+    <img src="./assets/obsidian-contribution-city-preview.svg" width="100%" alt="Obsidian Contribution City preview: a burgundy and antique-gold isometric skyline representing the last 91 days of GitHub contributions" />
   </a>
 </div>
 
-### Explore my GitHub activity
+**Obsidian Contribution City** turns the GitHub contribution calendar into a 91-day isometric city. Each tower represents one day, and its height is driven by that day's contribution count. The looping animation adds independently flickering windows, a moving scan beam, stars, and a moonlit skyline.
 
-GitHub maintains the authoritative contribution calendar on my [profile page](https://github.com/Rithishwaran1816). Visit it to see the contribution grid and repository activity directly from GitHub.
+- **Real data:** generated from the public GitHub contribution calendar through the GitHub GraphQL API.
+- **Automatic refresh:** GitHub Actions rebuilds the city every six hours.
+- **Honest scope:** the city reflects public contribution counts over a rolling 91-day window. It displays aggregate counts only—not repository names, commit messages, or private activity—and is not a second-by-second tracker.
+- **README playback:** the pull request includes a labelled visual preview. After the first successful workflow run on main, the workflow switches the README image to the generated looping GIF.
+
+Explore the authoritative [GitHub contribution calendar](https://github.com/Rithishwaran1816) for the full contribution history.
 
 ### Recent engineering activity
 
@@ -218,7 +223,7 @@ GitHub maintains the authoritative contribution calendar on my [profile page](ht
 
 I aim to understand the problem first, build a working foundation, validate the important paths, document the result, and improve it through iteration.
 
-<sub>This section is a self-hosted profile overview, not a live metrics feed. The contribution calendar and repository activity are linked directly to GitHub to avoid unreliable third-party statistics embeds.</sub>
+<sub>The city animation loops continuously between scheduled refreshes. Contribution data is fetched from GitHub and rebuilt automatically every six hours.</sub>
 
 ---
 
