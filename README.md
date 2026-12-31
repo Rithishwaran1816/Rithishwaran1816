@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/main/assets/transforming-geometry.gif" width="100%" alt="Rithishwaran K — Burgundy and antique-gold transforming architectural geometry animation" />
+  <img src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/main/assets/burgundy-ivory-header.svg" width="100%" alt="Rithishwaran K — animated burgundy and antique-gold architectural engineering banner" />
 
   <br />
 
