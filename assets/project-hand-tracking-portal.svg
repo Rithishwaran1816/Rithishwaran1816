@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="t d">
+<title id="t">Hand-Tracking Magic Portal — animated project cover</title><desc id="d">Real-time gesture tracking and interactive visual effects.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111015"/><stop offset="1" stop-color="#2B1922"/></linearGradient>
+ <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#9C754C"/><stop offset=".5" stop-color="#F0D6A0"/><stop offset="1" stop-color="#B66B85"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#B66B85" stop-opacity=".24"/><stop offset="1" stop-color="#B66B85" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+ <style>
+ .k{font:700 12px 'DejaVu Sans',Arial,sans-serif;letter-spacing:3px;fill:#D9B77E}
+ .h{font:700 34px Georgia,serif;fill:#FFF7F0}
+ .s{font:14px 'DejaVu Sans',Arial,sans-serif;fill:#CDBFC3}
+ .line{fill:none;stroke:#B66B85;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+ .thin{fill:none;stroke:#D8B77E;stroke-opacity:.6;stroke-width:1.2}
+ </style>
+</defs>
+<rect width="900" height="390" rx="20" fill="url(#bg)"/><rect x="1" y="1" width="898" height="388" rx="19" fill="none" stroke="#694253"/>
+<circle cx="660" cy="190" r="180" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M32 34H868" stroke="url(#gold)" stroke-width="2"/>
+<text x="48" y="75" class="k">RITHISHWARAN K / PROJECT ARCHIVE</text>
+<text x="48" y="145" class="h">Hand-Tracking Magic Portal</text>
+<text x="48" y="178" class="s">Real-time gesture tracking and interactive visual effects.</text>
+<text x="48" y="345" class="k">OBSIDIAN / BURGUNDY / ANTIQUE GOLD</text>
+
+<g transform="translate(630 190)">
+ <circle r="112" class="line" stroke-dasharray="7 10"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/></circle>
+ <circle r="86" class="thin"><animate attributeName="r" values="76;96;76" dur="3s" repeatCount="indefinite"/></circle>
+ <circle r="58" class="line" opacity=".7"><animate attributeName="r" values="48;65;48" dur="3s" repeatCount="indefinite"/></circle>
+ <path d="M-20 65L-20 4Q-20 -5 -13 -5Q-6 -5 -6 4V-37Q-6 -48 2 -48Q10 -48 10 -37V-12Q10 -23 18 -23Q26 -23 26 -12V-3Q26 -14 34 -14Q42 -14 42 -3V39Q42 73 9 82L-3 84Z" fill="#E6C8CF" fill-opacity=".12" stroke="#E6C8CF" stroke-width="2" stroke-linejoin="round"/>
+ <circle cx="2" cy="-48" r="4" fill="#D8B77E"><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" repeatCount="indefinite"/></circle>
+</g>
+<path d="M48 205H350" stroke="#684052" stroke-width="1"/>
+<text x="48" y="236" style="font:11px 'DejaVu Sans',Arial,sans-serif;letter-spacing:2px;fill:#D7A6B5">SELECTED BUILD</text>
+</svg>
