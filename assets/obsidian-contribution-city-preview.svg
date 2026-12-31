@@ -21,7 +21,7 @@
 <g font-family="DejaVu Sans,Arial,sans-serif">
   <text x="48" y="48" fill="#f4e8d3" font-size="23" font-weight="700" letter-spacing="1">OBSIDIAN / CONTRIBUTION CITY</text>
   <text x="50" y="76" fill="#d0a65d" font-size="10" font-weight="700" letter-spacing="2">A LIVING MAP OF THE LAST 13 WEEKS</text>
-  <text x="50" y="98" fill="#a48f89" font-size="10" letter-spacing="1">YOUR PUBLIC GITHUB ACTIVITY · 91-DAY DISTRICT</text>
+  <text x="50" y="98" fill="#a48f89" font-size="10" letter-spacing="1">GITHUB CONTRIBUTION ACTIVITY · 91-DAY DISTRICT</text>
 </g>
 <g opacity=".95">
   <use href="#tower" x="480" y="140"/>
@@ -118,7 +118,7 @@
 </g>
 <path d="M48 423H912" stroke="#ad705e" stroke-opacity=".5"/>
 <g font-family="DejaVu Sans,Arial,sans-serif" font-size="9" font-weight="700">
-  <text x="50" y="444" fill="#a48f89" letter-spacing="1">PUBLIC CONTRIBUTION DATA · AUTOMATIC REFRESH EVERY 6 HOURS</text>
+  <text x="50" y="444" fill="#a48f89" letter-spacing="1">CONTRIBUTION CALENDAR DATA · AUTOMATIC REFRESH EVERY 6 HOURS</text>
   <text x="690" y="444" fill="#d0a65d">QUIET · ACTIVE · INTENSE</text>
 </g>
 <rect x="620" y="22" width="288" height="30" rx="7" fill="#461d2b" stroke="#d0a65d" stroke-opacity=".8"/>
