@@ -70,37 +70,68 @@ This is a **phase-based snapshot**, not a dated chronology. Each stage reflects 
 
 ---
 
-## Selected projects
+## Project gallery
 
 <div align="center">
-  <img src="./assets/burgundy-project-gallery.svg" width="100%" alt="Four featured engineering projects: Portable Offline AI, J.A.R.V.I.S., Hand-Tracking Magic Portal, and 3D Rendering Lab" />
+  <img src="./assets/burgundy-signal.svg" width="100%" alt="Burgundy animated engineering signal" />
+  <br />
+  <sub>FOUR BUILDS / FOUR MOTION STUDIES / ONE CONTINUOUS EXPERIMENT</sub>
 </div>
 
-### Portable Offline AI
-A USB-oriented local LLM launcher for Windows and Linux.
+A visual index of selected projects. Each cover has its own lightweight motion concept inspired by the system it represents.
 
-**Stack:** Python · Bash · llama.cpp · GGUF  
-**Repository:** [Explore Portable Offline AI](https://github.com/Rithishwaran1816/portable-offline-ai)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rithishwaran1816/portable-offline-ai">
+        <img src="./assets/project-portable-offline-ai.svg" width="100%" alt="Animated Portable Offline AI cover showing a USB drive and local inference signal" />
+      </a>
+      <h3>01 / Portable Offline AI</h3>
+      A USB-oriented local LLM launcher for Windows and Linux. Keeps the model runtime and materials portable, with local inference powered by llama.cpp.
+      <br /><br />
+      <sub>PYTHON · BASH · LLAMA.CPP · GGUF</sub>
+      <br /><br />
+      <a href="https://github.com/Rithishwaran1816/portable-offline-ai">EXPLORE PROJECT ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rithishwaran1816/Ai-Assistant">
+        <img src="./assets/project-jarvis.svg" width="100%" alt="Animated J.A.R.V.I.S. cover with an orbital AI signal" />
+      </a>
+      <h3>02 / J.A.R.V.I.S.</h3>
+      A Flutter mobile assistant connected to a FastAPI backend and NVIDIA Nemotron model API, with voice-oriented assistant features.
+      <br /><br />
+      <sub>FLUTTER · FASTAPI · NVIDIA NEMOTRON</sub>
+      <br /><br />
+      <a href="https://github.com/Rithishwaran1816/Ai-Assistant">EXPLORE PROJECT ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rithishwaran1816/Computer-vision">
+        <img src="./assets/project-hand-tracking-portal.svg" width="100%" alt="Animated hand-tracking portal cover with a gesture silhouette and ripple rings" />
+      </a>
+      <h3>03 / Hand-Tracking Magic Portal</h3>
+      A real-time computer-vision experiment using hand tracking, gesture controls and interactive visual effects.
+      <br /><br />
+      <sub>PYTHON · OPENCV · MEDIAPIPE</sub>
+      <br /><br />
+      <a href="https://github.com/Rithishwaran1816/Computer-vision">EXPLORE PROJECT ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rithishwaran1816/3d-rendering">
+        <img src="./assets/project-3d-rendering.svg" width="100%" alt="Animated 3D Rendering Lab cover with a rotating wireframe geometry" />
+      </a>
+      <h3>04 / 3D Rendering Lab</h3>
+      A collection of 3D visualization and spatial reconstruction experiments exploring geometry, rendering and reconstruction workflows.
+      <br /><br />
+      <sub>3D · VISUALIZATION · RECONSTRUCTION</sub>
+      <br /><br />
+      <a href="https://github.com/Rithishwaran1816/3d-rendering">EXPLORE PROJECT ↗</a>
+    </td>
+  </tr>
+</table>
 
-### J.A.R.V.I.S.
-A Flutter assistant with a FastAPI backend and NVIDIA model API.
-
-**Stack:** Flutter · FastAPI · NVIDIA Nemotron  
-**Repository:** [Explore J.A.R.V.I.S.](https://github.com/Rithishwaran1816/Ai-Assistant)
-
-### Hand-Tracking Magic Portal
-Real-time hand tracking, gesture controls, and visual effects.
-
-**Stack:** Python · OpenCV · MediaPipe  
-**Repository:** [Explore Computer Vision](https://github.com/Rithishwaran1816/Computer-vision)
-
-### 3D Rendering Lab
-3D visualization and spatial reconstruction experiments.
-
-**Stack:** 3D · Visualization · Experiments  
-**Repository:** [Explore 3D Rendering Lab](https://github.com/Rithishwaran1816/3d-rendering)
-
-*These are selected repositories and experiments, not a claim that every project is production-ready.*
+<sub>Animated covers are original visual artwork, not screenshots of running applications. Project descriptions reflect the linked repositories and their current scope.</sub>
 
 ---
 
