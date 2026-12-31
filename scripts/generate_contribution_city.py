@@ -209,7 +209,7 @@ def render_frame(days, total, start, today, frame):
     draw.ellipse((scan_x - 3, 145, scan_x + 3, 151), fill=(*IVORY, 150))
 
     draw.line((48, 423, WIDTH - 48, 423), fill=(173, 112, 94, 75), width=1)
-    draw.text((50, 437), "PUBLIC GITHUB CONTRIBUTIONS  /  AUTO-REFRESH EVERY 6 HOURS", font=load_font(9, True), fill=MUTED)
+    draw.text((50, 437), "GITHUB CONTRIBUTION CALENDAR  /  AUTO-REFRESH EVERY 6 HOURS", font=load_font(9, True), fill=MUTED)
     draw.text((WIDTH - 270, 437), "QUIET  ▪  ACTIVE  ▪  INTENSE", font=load_font(9, True), fill=GOLD)
     return image
 
