@@ -167,7 +167,7 @@ The goal is to build a genuinely useful, testable application and document the e
 
 <div align="center">
   <a href="https://github.com/Rithishwaran1816">
-    <img src="./assets/obsidian-contribution-city-preview.svg" width="100%" alt="Obsidian Contribution City preview: a burgundy and antique-gold isometric skyline representing the last 91 days of GitHub contributions" />
+    <img src="./assets/obsidian-contribution-city.gif" width="100%" alt="Obsidian Contribution City preview: a burgundy and antique-gold isometric skyline representing the last 91 days of GitHub contributions" />
   </a>
 </div>
 
