@@ -171,7 +171,7 @@ The goal is to build a genuinely useful, testable application and document the e
   </a>
 </div>
 
-**Obsidian Contribution City** turns the GitHub contribution calendar into a 91-day isometric city. Each tower represents one day, and its height is driven by that day's contribution count. The looping animation adds independently flickering windows, a moving scan beam, stars, and a moonlit skyline.
+**Obsidian Contribution City** turns the GitHub contribution calendar into a 91-day isometric city. Each tower represents one day, and its height is driven by that day's contribution count. The looping animation features a layered skyline, stepped landmark crowns, perspective-aligned illuminated windows, a moving scan beam, stars, and a moonlit atmosphere.
 
 - **Real data:** generated from the public GitHub contribution calendar through the GitHub GraphQL API.
 - **Automatic refresh:** GitHub Actions rebuilds the city every six hours.
