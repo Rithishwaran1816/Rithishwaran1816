@@ -32,14 +32,15 @@
 
 ## About
 
-I'm an IT undergraduate and software developer focused on building practical products with AI and modern web technologies. I work across **agentic AI, large language models (LLMs), Python, full-stack development, and cross-platform applications**.
+<div align="center">
+  <img src="./assets/obsidian-about-identity.svg" width="100%" alt="Animated Obsidian engineering identity panel showing four focus areas: agentic AI, full-stack applications, systems foundations, and applied technology." />
+</div>
 
-As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**, I work on digital products including AI assistants, chatbots, websites, and mobile applications.
+I'm an IT undergraduate and software developer interested in turning ideas into practical, dependable software. My work spans **agentic AI, full-stack development, cross-platform applications, and systems engineering**.
 
-- **Building:** AI agents, LLM-powered applications, APIs, and full-stack products.
-- **Working with:** Python, FastAPI, Flutter, JavaScript/TypeScript, databases, and Linux.
-- **Exploring:** Cloud engineering, computer vision, local AI systems, and spatial computing.
-- **Interested in:** Open-source software, developer tools, automation, and dependable system design.
+As the founder of **[Zyphora Creations](https://github.com/zyphora-creations)**, I collaborate on digital products including AI assistants, chatbots, websites, and mobile applications.
+
+**My approach:** explore the problem, design a clear foundation, build a working solution, and validate it through iteration. I’m currently deepening my skills in cloud engineering, local AI systems, computer vision, and spatial computing.
 
 ---
 
