@@ -1,104 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="t d">
-<title id="t">Rithishwaran K — Architectural cube engineering banner</title>
-<desc id="d">Burgundy and antique-gold engineering banner with a continuously rotating, layered geometric cube, precision corner nodes and a faceted central core.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#101014"><animate attributeName="stop-color" values="#101014;#191219;#101014" dur="16s" repeatCount="indefinite"/></stop>
-    <stop offset=".52" stop-color="#21151D"/><stop offset="1" stop-color="#351B29"/>
-  </linearGradient>
-  <linearGradient id="wine"><stop stop-color="#4A1F30"/><stop offset=".52" stop-color="#8B3B56"/><stop offset="1" stop-color="#B45C76"/></linearGradient>
-  <linearGradient id="gold"><stop stop-color="#80603D"/><stop offset=".48" stop-color="#E0C18A"/><stop offset="1" stop-color="#A77B4C"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#9B405D" stop-opacity=".36"/><stop offset="1" stop-color="#9B405D" stop-opacity="0"/></radialGradient>
-  <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D8B77E" stop-opacity="0"/><stop offset=".5" stop-color="#D8B77E" stop-opacity=".22"/><stop offset="1" stop-color="#D8B77E" stop-opacity="0"/></linearGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#F7F0EA" stroke-opacity=".045"/></pattern>
-  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".38"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <clipPath id="clip"><rect width="1200" height="390" rx="22"/></clipPath>
-</defs>
-<g clip-path="url(#clip)">
-  <rect width="1200" height="390" fill="url(#bg)"/><rect width="1200" height="390" fill="url(#grid)"/>
-  <ellipse cx="980" cy="190" rx="310" ry="250" fill="url(#glow)"><animate attributeName="opacity" values=".55;1;.55" dur="9s" repeatCount="indefinite"/></ellipse>
-  <rect x="-360" y="0" width="260" height="390" fill="url(#scan)" opacity=".8"><animate attributeName="x" values="-360;1320;-360" dur="13s" repeatCount="indefinite"/></rect>
-  <path d="M0 0H1200V9H0Z" fill="url(#wine)"/><path d="M0 381H1200" stroke="url(#gold)" stroke-width="2" opacity=".8"/>
-  <path d="M0 330L410 390H0Z" fill="#762F46" opacity=".13"/><path d="M760 0L1200 0V390H1080C950 300 890 190 760 0Z" fill="#FFFFFF" opacity=".025"/>
-
-  <!-- Transforming geometry: a precision line sculpture unfolding from a central axis -->
-  <g transform="translate(980 190)">
-    <!-- Faint construction guides, deliberately not circular -->
-    <g fill="none" stroke="#D8B77E" stroke-width="1" opacity=".22">
-      <path d="M-190 0H190 M0-150V150 M-150-90L150 90 M-150 90L150-90" stroke-dasharray="2 9"/>
-      <path d="M-176-112L-118-112L-118-54 M176 112L118 112L118 54"/>
-    </g>
-
-    <!-- The central folded form: six architectural planes open and close in sequence -->
-    <g fill="none" stroke="#D8B77E" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
-      <path d="M0 0L0-72L62-108L124-72L124 0L62 36Z" opacity=".86" stroke-dasharray="440" stroke-dashoffset="440">
-        <animate attributeName="stroke-dashoffset" values="440;0;0;440" keyTimes="0;.22;.78;1" dur="12s" repeatCount="indefinite"/>
-      </path>
-      <path d="M0 0L-62-36L-62-108L0-144L62-108" opacity=".75" stroke-dasharray="360" stroke-dashoffset="360">
-        <animate attributeName="stroke-dashoffset" values="360;0;0;360" keyTimes="0;.25;.75;1" dur="12s" repeatCount="indefinite"/>
-      </path>
-      <path d="M0 0L-62 36L-124 0L-124-72L-62-108" opacity=".72" stroke-dasharray="360" stroke-dashoffset="360">
-        <animate attributeName="stroke-dashoffset" values="360;0;0;360" keyTimes="0;.3;.7;1" dur="12s" repeatCount="indefinite"/>
-      </path>
-    </g>
-
-    <!-- Left plane folds outward, then returns -->
-    <g transform="translate(-4 0)">
-      <path d="M0 0L-72-42L-144 0L-144 84L-72 126L0 84Z" fill="#8B3B56" fill-opacity=".075" stroke="#B98568" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="520" stroke-dashoffset="520">
-        <animate attributeName="stroke-dashoffset" values="520;0;0;520" keyTimes="0;.2;.8;1" dur="12s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="translate" values="0 0;-18 0;-18 0;0 0" keyTimes="0;.25;.75;1" dur="12s" repeatCount="indefinite"/>
-      </path>
-      <path d="M-72-42V42L0 84M-144 0L-72 42L0 0" stroke="#D8B77E" stroke-opacity=".65" stroke-width="1.2" fill="none"/>
-    </g>
-
-    <!-- Right plane unfolds in a counter motion -->
-    <g>
-      <path d="M0 0L72-42L144 0L144 84L72 126L0 84Z" fill="#D8B77E" fill-opacity=".045" stroke="#E0C18A" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="520" stroke-dashoffset="520">
-        <animate attributeName="stroke-dashoffset" values="520;0;0;520" keyTimes="0;.28;.72;1" dur="12s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="translate" values="0 0;18 0;18 0;0 0" keyTimes="0;.25;.75;1" dur="12s" repeatCount="indefinite"/>
-      </path>
-      <path d="M72-42V42L0 84M144 0L72 42L0 0" stroke="#D8B77E" stroke-opacity=".7" stroke-width="1.2" fill="none"/>
-    </g>
-
-    <!-- Upper and lower folded facets -->
-    <g fill="none" stroke="#E8C995" stroke-width="1.5" stroke-linejoin="round">
-      <path d="M0 0L-72-42L0-84L72-42Z" stroke-dasharray="300" stroke-dashoffset="300">
-        <animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;.32;.68;1" dur="12s" repeatCount="indefinite"/>
-      </path>
-      <path d="M0 0L-72 42L0 84L72 42Z" stroke-dasharray="300" stroke-dashoffset="300">
-        <animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;.38;.62;1" dur="12s" repeatCount="indefinite"/>
-      </path>
-    </g>
-
-    <!-- Independent thin construction rails slide through the form -->
-    <g fill="none" stroke="#A77B4C" stroke-width="1.1" opacity=".72">
-      <path d="M-164-126L-92-84L-92 84L-164 126">
-        <animateTransform attributeName="transform" type="translate" values="0 0;16 0;0 0" dur="9s" repeatCount="indefinite"/>
-      </path>
-      <path d="M164-126L92-84L92 84L164 126">
-        <animateTransform attributeName="transform" type="translate" values="0 0;-16 0;0 0" dur="9s" repeatCount="indefinite"/>
-      </path>
-    </g>
-
-    <!-- Small solid center pin: the visual anchor, not a glowing orb -->
-    <path d="M0-17L15-8.5V8.5L0 17L-15 8.5V-8.5Z" fill="#D8B77E" fill-opacity=".95" stroke="#F0D9A8" stroke-width="1.4">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="60" dur="12s" repeatCount="indefinite"/>
-    </path>
-
-    <!-- Tiny endpoint markers -->
-    <g fill="#E8C995">
-      <path d="M-144 0l4 -4l4 4l-4 4Z"><animate attributeName="opacity" values=".3;1;.3" dur="3.8s" repeatCount="indefinite"/></path>
-      <path d="M144 84l4 -4l4 4l-4 4Z"><animate attributeName="opacity" values="1;.3;1" dur="4.2s" repeatCount="indefinite"/></path>
-      <path d="M0-144l4 -4l4 4l-4 4Z"><animate attributeName="opacity" values=".3;1;.3" dur="3.2s" repeatCount="indefinite"/></path>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Rithishwaran K — Obsidian Crimson engineering profile</title>
+  <desc id="desc">A cinematic black and burgundy hero banner with a monochrome portrait, crimson ambient lighting, and an editorial engineering identity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07080b"/>
+      <stop offset=".58" stop-color="#100b0e"/>
+      <stop offset="1" stop-color="#1b0b12"/>
+    </linearGradient>
+    <radialGradient id="redGlow" cx="78%" cy="48%" r="58%">
+      <stop offset="0" stop-color="#a52b4d" stop-opacity=".48"/>
+      <stop offset=".48" stop-color="#6e1832" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#09090c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="photoFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a090c" stop-opacity=".04"/>
+      <stop offset=".72" stop-color="#0a090c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0a090c" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b98a54" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#d4b27b" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#b98a54" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#d7c5c0" stroke-opacity=".055" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#d7c5c0" fill-opacity=".12"/>
+    </pattern>
+    <clipPath id="portraitClip">
+      <rect x="842" y="18" width="326" height="384" rx="18"/>
+    </clipPath>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="420" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="20" fill="url(#redGlow)"/>
+  <rect width="1200" height="420" rx="20" fill="url(#grid)"/>
+  <path d="M0 344H1200" stroke="#c9a66b" stroke-opacity=".18"/>
+  <path d="M54 62H725" stroke="url(#goldLine)" stroke-width="1"/>
+  <path d="M54 62V358" stroke="#8e2945" stroke-opacity=".62"/>
+  <circle cx="842" cy="205" r="180" fill="#8f1d3d" opacity=".16" filter="url(#softShadow)"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="82" y="103" fill="#d5b77f" font-size="13" font-weight="700" letter-spacing="4">OBSIDIAN  /  PERSONAL ENGINEERING PROFILE</text>
+    <text x="78" y="184" fill="#f5f0e9" font-size="57" font-weight="750" letter-spacing="-2.6">RITHISHWARAN</text>
+    <text x="82" y="239" fill="#f5f0e9" font-size="57" font-weight="750" letter-spacing="-2.6">K<tspan fill="#a93655">.</tspan></text>
+    <text x="84" y="287" fill="#d8c9c5" font-size="17" letter-spacing="1.4">FOUNDER  ·  AGENTIC AI DEVELOPER</text>
+    <text x="84" y="316" fill="#d8c9c5" font-size="17" letter-spacing="1.4">FULL-STACK ENGINEERING  ·  CLOUD EXPLORATION</text>
+    <text x="84" y="370" fill="#b9a8a5" font-size="12" letter-spacing="2.4">BUILD WITH CURIOSITY. ENGINEER WITH INTENT.</text>
   </g>
-
-  <path d="M64 62H96M64 62V94M1136 62H1104M1136 62V94M64 328H96M64 328V296M1136 328H1104M1136 328V296" stroke="url(#gold)" stroke-width="2" fill="none"/>
-  <text x="96" y="111" fill="#D9A9B7" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">ENGINEERING PORTFOLIO  /  2026</text>
-  <text x="91" y="194" fill="#FFF8F1" font-family="Georgia, 'Times New Roman', serif" font-size="65" font-weight="700">RITHISHWARAN K</text>
-  <path d="M96 216H535" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="440" stroke-dashoffset="440"><animate attributeName="stroke-dashoffset" values="440;0;0" keyTimes="0;.6;1" dur="7s" repeatCount="indefinite"/></path>
-  <text x="96" y="260" fill="#E8B9C7" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600">Founder @ Zyphora Creations</text>
-  <text x="96" y="296" fill="#E6DCE0" font-family="Inter, Arial, sans-serif" font-size="15" letter-spacing="1.1">AGENTIC AI  ·  FULL-STACK  ·  CLOUD &amp; INTELLIGENT PRODUCTS</text>
-  <text x="96" y="337" fill="#D2B17D" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2.4">BUILDING USEFUL SYSTEMS WITH PURPOSE</text>
-</g>
+  <g clip-path="url(#portraitClip)">
+    <image x="805" y="-14" width="400" height="534" preserveAspectRatio="xMidYMid slice" xlink:href="obsidian-portrait.jpg"/>
+    <rect x="842" y="18" width="326" height="384" fill="url(#photoFade)"/>
+    <rect x="842" y="18" width="326" height="384" fill="#5d1028" opacity=".10"/>
+  </g>
+  <rect x="842" y="18" width="326" height="384" rx="18" fill="none" stroke="#c18b63" stroke-opacity=".42"/>
+  <path d="M826 36V384" stroke="#b53a58" stroke-width="2" stroke-linecap="round"/>
+  <path d="M1179 18V402" stroke="#b53a58" stroke-opacity=".42"/>
+  <circle cx="1179" cy="36" r="3" fill="#d4b27b"/>
+  <circle cx="1179" cy="384" r="3" fill="#d4b27b"/>
+  <text x="1168" y="410" text-anchor="end" fill="#a58e8a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" letter-spacing="2">01 / PROFILE</text>
 </svg>
