@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/main/assets/burgundy-ivory-header.svg?v=matrix-waterfall-20270102" width="100%" alt="Rithishwaran K — animated burgundy and antique-gold architectural engineering banner" />
+  <img src="https://raw.githubusercontent.com/Rithishwaran1816/Rithishwaran1816/main/assets/burgundy-ivory-header.svg?v=full-name-dense-matrix-waterfall-20270102" width="100%" alt="Rithishwaran K — animated burgundy and antique-gold architectural engineering banner" />
 
   <br />
 
