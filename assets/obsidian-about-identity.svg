@@ -16,7 +16,7 @@
     <circle r="88" fill="none" stroke="#c9a66b" stroke-opacity=".55" stroke-dasharray="2 9" stroke-width="2"/>
     <circle r="65" fill="url(#wine)" fill-opacity=".28" stroke="url(#gold)" stroke-width="1.5"/>
     <path d="M-36 48V-52H-16V-4L29-52H55L12-6L58 48H32L-3 7L-16 20V48Z" fill="#f4ead7" opacity=".96"/>
-    <circle r="4" fill="#f0ce88" filter="url(#glow)"><animateMotion dur="8s" repeatCount="indefinite" path="M0,-105 A105,105 0 1 1 -.1,-105"/></animateMotion></circle>
+    <circle r="4" fill="#f0ce88" filter="url(#glow)"><animateMotion dur="8s" repeatCount="indefinite" path="M0,-105 A105,105 0 1 1 -.1,-105"/></circle>
   </g>
   <g font-family="Segoe UI,Arial,sans-serif">
     <text x="340" y="75" fill="#d7b779" font-size="13" letter-spacing="4">01 / ENGINEERING IDENTITY</text>
